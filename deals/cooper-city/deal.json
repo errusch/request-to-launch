@@ -1,0 +1,35 @@
+{
+ "id": "cooper-city",
+ "title": "Laserfiche document management system",
+ "customer": "Cooper City, Florida",
+ "vendor": "Global Solutions Group",
+ "value": "87955.25",
+ "source_url": "https://mccmeetings.blob.core.usgovcloudapi.net/coopercity-pubu/MEET-Packet-c4d11038f9e249548b731851eff8b9b0.pdf",
+ "documents": [
+  {
+   "role": "request",
+   "label": "City's request",
+   "pdf": "pdf/request.pdf",
+   "first_page": 898
+  },
+  {
+   "role": "proposal",
+   "label": "Vendor's proposal",
+   "pdf": "pdf/proposal.pdf",
+   "first_page": 764
+  },
+  {
+   "role": "contract",
+   "label": "Contract",
+   "pdf": "pdf/contract.pdf",
+   "first_page": 712
+  },
+  {
+   "role": "background",
+   "label": "City staff report",
+   "pdf": "pdf/background.pdf",
+   "first_page": 708
+  }
+ ],
+ "not_read": "The city published 266 pages for this item and 161 of them were read. The other 105 are the vendor's cover pages, résumés, references, signed forms and product sheets, a second copy of its answers to the city's questions (the contract has them on pages 728 to 755), and the city's checks on the vendor."
+}

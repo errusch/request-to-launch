@@ -1,0 +1,59 @@
+@font-face { font-family: Barlow; font-weight: 400; font-display: swap; src: url(fonts/barlow-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: Barlow; font-weight: 500; font-display: swap; src: url(fonts/barlow-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: Barlow; font-weight: 600; font-display: swap; src: url(fonts/barlow-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Barlow Semi Condensed"; font-weight: 500; font-display: swap; src: url(fonts/barlow-semi-condensed-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Barlow Semi Condensed"; font-weight: 600; font-display: swap; src: url(fonts/barlow-semi-condensed-latin-600-normal.woff2) format("woff2"); }
+
+:root {
+  /* Ink on a cool, light background. Each bright color has one meaning. */
+  --ground: oklch(94.5% 0.012 215);
+  --sheet: oklch(99.4% 0.002 215);
+  --picked: oklch(96.8% 0.014 235);
+  --ink: oklch(25% 0.035 255);
+  --ink-2: oklch(44% 0.028 252);
+  --ink-3: oklch(53% 0.022 250);
+  --rule: oklch(87% 0.012 230);
+  --rule-strong: oklch(74% 0.018 235);
+  --field: oklch(58% 0.02 240);         /* the edge of a field or a button */
+  --marker: oklch(93% 0.19 104);        /* exact words from a page, nothing else */
+  --clash: oklch(51% 0.195 27);         /* a break or a contradiction */
+  --clash-soft: oklch(96% 0.022 27);
+  --done: oklch(47% 0.115 158);         /* decided, passed */
+  --done-soft: oklch(95.5% 0.03 158);
+  --link: oklch(46% 0.17 258);
+
+  --sans: Barlow, "Avenir Next", system-ui, sans-serif;
+  --narrow: "Barlow Semi Condensed", "Avenir Next Condensed", Barlow, sans-serif;
+
+  --t-s: 0.8125rem;
+  --t-m: 0.9375rem;
+  --t-l: 1.125rem;
+  --t-xl: clamp(1.35rem, 1.1rem + 0.7vw, 1.7rem);
+  --t-title: clamp(1.5rem, 1.1rem + 1.9vw, 2.6rem);
+
+  --measure: 58ch;                      /* running text, about 75 letters in Barlow */
+  --edge: clamp(1rem, 3.4vw, 3rem);     /* the margin of the page */
+  --fold: 3.75rem;                      /* the space between two facing pages */
+  --quick: 140ms;
+  --sweep: 420ms;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { color-scheme: light; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ground); color: var(--ink); font: 400 var(--t-m)/1.45 var(--sans); }
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+button, input, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: var(--link); text-underline-offset: 0.18em; }
+:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; }
+.num { font-variant-numeric: tabular-nums lining-nums; }
+.quiet { color: var(--ink-2); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: fixed; left: 1rem; top: -4rem; background: var(--sheet); padding: 0.6rem 1rem; z-index: 20; }
+.skip:focus { top: 1rem; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

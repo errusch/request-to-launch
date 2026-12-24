@@ -1,0 +1,19 @@
+notes/
+.venv/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+out/
+work/
+.coverage
+.pytest_cache/
+.ruff_cache/
+# page pictures are drawn again when they are missing
+deals/*/pages/*.webp
+# what a reviewer decided and what was sent stays on this machine
+deals/*/decisions.json
+deals/*/sent.json
+deals/*/salesforce.json
+deals/*/board.json
+deals/*/findings.before.json

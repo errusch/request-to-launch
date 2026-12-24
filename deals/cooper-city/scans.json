@@ -1,0 +1,2684 @@
+{
+ "pages": {
+  "request-953": [
+   {
+    "top": 0.1458,
+    "bottom": 0.1628,
+    "cells": [
+     {
+      "text": "Form W-9",
+      "left": 0.1709,
+      "right": 0.2485
+     },
+     {
+      "text": "Request for Taxpayer",
+      "left": 0.4172,
+      "right": 0.5798
+     },
+     {
+      "text": "Give Form to the",
+      "left": 0.7277,
+      "right": 0.8144
+     }
+    ]
+   },
+   {
+    "top": 0.1605,
+    "bottom": 0.1718,
+    "cells": [
+     {
+      "text": "Identification Number and Certification",
+      "left": 0.3506,
+      "right": 0.6458
+     },
+     {
+      "text": "requester. Do not",
+      "left": 0.7277,
+      "right": 0.8187
+     }
+    ]
+   },
+   {
+    "top": 0.1657,
+    "bottom": 0.1728,
+    "cells": [
+     {
+      "text": "(Rev. October 2018)",
+      "left": 0.1709,
+      "right": 0.2473
+     }
+    ]
+   },
+   {
+    "top": 0.1728,
+    "bottom": 0.1808,
+    "cells": [
+     {
+      "text": "Department of the Treasury",
+      "left": 0.1709,
+      "right": 0.2668
+     },
+     {
+      "text": "send to the IRS.",
+      "left": 0.7277,
+      "right": 0.8108
+     }
+    ]
+   },
+   {
+    "top": 0.1798,
+    "bottom": 0.1879,
+    "cells": [
+     {
+      "text": "Internal Revenue Service",
+      "left": 0.1709,
+      "right": 0.2583
+     },
+     {
+      "text": "► Go to www.irs.gov/FormW9 for instructions and the latest information.",
+      "left": 0.3304,
+      "right": 0.6653
+     }
+    ]
+   },
+   {
+    "top": 0.1912,
+    "bottom": 0.1983,
+    "cells": [
+     {
+      "text": "1 Name (as shown on your income tax return). Name is required on this line; do not leave this line blank.",
+      "left": 0.2021,
+      "right": 0.5975
+     }
+    ]
+   },
+   {
+    "top": 0.2139,
+    "bottom": 0.221,
+    "cells": [
+     {
+      "text": "2 Business name/disregarded entity name, if different from above",
+      "left": 0.2021,
+      "right": 0.4526
+     }
+    ]
+   },
+   {
+    "top": 0.2337,
+    "bottom": 0.3599,
+    "cells": [
+     {
+      "text": "Print or type. See Specific Instructions on page 3.",
+      "left": 0.1721,
+      "right": 0.1941
+     }
+    ]
+   },
+   {
+    "top": 0.2375,
+    "bottom": 0.245,
+    "cells": [
+     {
+      "text": "3 Check appropriate box for federal tax classification of the person whose name is entered on line 1. Check only one of the",
+      "left": 0.2021,
+      "right": 0.6708
+     },
+     {
+      "text": "4 Exemptions (codes apply only to",
+      "left": 0.6824,
+      "right": 0.8163
+     }
+    ]
+   },
+   {
+    "top": 0.245,
+    "bottom": 0.2526,
+    "cells": [
+     {
+      "text": "following seven boxes.",
+      "left": 0.2112,
+      "right": 0.298
+     },
+     {
+      "text": "certain entities, not individuals; see",
+      "left": 0.6824,
+      "right": 0.8163
+     }
+    ]
+   },
+   {
+    "top": 0.2526,
+    "bottom": 0.2597,
+    "cells": [
+     {
+      "text": "instructions on page 3):",
+      "left": 0.6824,
+      "right": 0.7717
+     }
+    ]
+   },
+   {
+    "top": 0.2597,
+    "bottom": 0.2767,
+    "cells": [
+     {
+      "text": "[ ] Individual/sole proprietor or single-member LLC",
+      "left": 0.2063,
+      "right": 0.3286
+     },
+     {
+      "text": "[ ] C Corporation",
+      "left": 0.3445,
+      "right": 0.416
+     },
+     {
+      "text": "[ ] S Corporation",
+      "left": 0.4319,
+      "right": 0.5009
+     },
+     {
+      "text": "[ ] Partnership",
+      "left": 0.5193,
+      "right": 0.5798
+     },
+     {
+      "text": "[ ] Trust/estate",
+      "left": 0.6066,
+      "right": 0.6678
+     }
+    ]
+   },
+   {
+    "top": 0.2715,
+    "bottom": 0.2791,
+    "cells": [
+     {
+      "text": "Exempt payee code (if any)",
+      "left": 0.6824,
+      "right": 0.7827
+     }
+    ]
+   },
+   {
+    "top": 0.2833,
+    "bottom": 0.2914,
+    "cells": [
+     {
+      "text": "[ ] Limited liability company. Enter the tax classification (C=C corporation, S=S corporation, P=Partnership) ►",
+      "left": 0.2063,
+      "right": 0.6262
+     }
+    ]
+   },
+   {
+    "top": 0.2947,
+    "bottom": 0.3018,
+    "cells": [
+     {
+      "text": "Note: Check the appropriate box in the line above for the tax classification of the single-member owner. Do not check",
+      "left": 0.2235,
+      "right": 0.672
+     },
+     {
+      "text": "Exemption from FATCA reporting",
+      "left": 0.6824,
+      "right": 0.8089
+     }
+    ]
+   },
+   {
+    "top": 0.3018,
+    "bottom": 0.3088,
+    "cells": [
+     {
+      "text": "LLC if the LLC is classified as a single-member LLC that is disregarded from the owner unless the owner of the LLC is",
+      "left": 0.2235,
+      "right": 0.6708
+     }
+    ]
+   },
+   {
+    "top": 0.306,
+    "bottom": 0.3136,
+    "cells": [
+     {
+      "text": "code (if any)",
+      "left": 0.6837,
+      "right": 0.7295
+     }
+    ]
+   },
+   {
+    "top": 0.3088,
+    "bottom": 0.3159,
+    "cells": [
+     {
+      "text": "another LLC that is not disregarded from the owner for U.S. federal tax purposes. Otherwise, a single-member LLC that",
+      "left": 0.2235,
+      "right": 0.6769
+     }
+    ]
+   },
+   {
+    "top": 0.3164,
+    "bottom": 0.3235,
+    "cells": [
+     {
+      "text": "is disregarded from the owner should check the appropriate box for the tax classification of its owner.",
+      "left": 0.2235,
+      "right": 0.6085
+     }
+    ]
+   },
+   {
+    "top": 0.3268,
+    "bottom": 0.3348,
+    "cells": [
+     {
+      "text": "[ ] Other (see instructions) ►",
+      "left": 0.2063,
+      "right": 0.32
+     },
+     {
+      "text": "(Applies to accounts maintained outside the U.S.)",
+      "left": 0.6824,
+      "right": 0.8163
+     }
+    ]
+   },
+   {
+    "top": 0.3372,
+    "bottom": 0.3448,
+    "cells": [
+     {
+      "text": "5 Address (number, street, and apt. or suite no.) See instructions.",
+      "left": 0.2021,
+      "right": 0.4514
+     },
+     {
+      "text": "Requester's name and address (optional)",
+      "left": 0.603,
+      "right": 0.7594
+     }
+    ]
+   },
+   {
+    "top": 0.3594,
+    "bottom": 0.367,
+    "cells": [
+     {
+      "text": "6 City, state, and ZIP code",
+      "left": 0.2021,
+      "right": 0.306
+     }
+    ]
+   },
+   {
+    "top": 0.3816,
+    "bottom": 0.3892,
+    "cells": [
+     {
+      "text": "7 List account number(s) here (optional)",
+      "left": 0.2021,
+      "right": 0.3536
+     }
+    ]
+   },
+   {
+    "top": 0.4043,
+    "bottom": 0.4142,
+    "cells": [
+     {
+      "text": "Part I",
+      "left": 0.177,
+      "right": 0.2088
+     },
+     {
+      "text": "Taxpayer Identification Number (TIN)",
+      "left": 0.2375,
+      "right": 0.4502
+     }
+    ]
+   },
+   {
+    "top": 0.4156,
+    "bottom": 0.4251,
+    "cells": [
+     {
+      "text": "Enter your TIN in the appropriate box. The TIN provided must match the name given on line 1 to avoid",
+      "left": 0.1709,
+      "right": 0.6115
+     },
+     {
+      "text": "Social security number",
+      "left": 0.6378,
+      "right": 0.7319
+     }
+    ]
+   },
+   {
+    "top": 0.4256,
+    "bottom": 0.4336,
+    "cells": [
+     {
+      "text": "backup withholding. For individuals, this is generally your social security number (SSN). However, for a",
+      "left": 0.1709,
+      "right": 0.6146
+     }
+    ]
+   },
+   {
+    "top": 0.4336,
+    "bottom": 0.4416,
+    "cells": [
+     {
+      "text": "resident alien, sole proprietor, or disregarded entity, see the instructions for Part I, later. For other",
+      "left": 0.1709,
+      "right": 0.5938
+     },
+     {
+      "text": "–",
+      "left": 0.694,
+      "right": 0.7008
+     },
+     {
+      "text": "–",
+      "left": 0.7466,
+      "right": 0.7533
+     }
+    ]
+   },
+   {
+    "top": 0.4426,
+    "bottom": 0.4506,
+    "cells": [
+     {
+      "text": "entities, it is your employer identification number (EIN). If you do not have a number, see How to get a",
+      "left": 0.1709,
+      "right": 0.6109
+     }
+    ]
+   },
+   {
+    "top": 0.4506,
+    "bottom": 0.4586,
+    "cells": [
+     {
+      "text": "TIN, later.",
+      "left": 0.1709,
+      "right": 0.2131
+     },
+     {
+      "text": "or",
+      "left": 0.6335,
+      "right": 0.6439
+     }
+    ]
+   },
+   {
+    "top": 0.461,
+    "bottom": 0.47,
+    "cells": [
+     {
+      "text": "Note: If the account is in more than one name, see the instructions for line 1. Also see What Name and",
+      "left": 0.1709,
+      "right": 0.6146
+     },
+     {
+      "text": "Employer identification number",
+      "left": 0.6378,
+      "right": 0.7649
+     }
+    ]
+   },
+   {
+    "top": 0.4705,
+    "bottom": 0.4785,
+    "cells": [
+     {
+      "text": "Number To Give the Requester for guidelines on whose number to enter.",
+      "left": 0.1709,
+      "right": 0.4856
+     }
+    ]
+   },
+   {
+    "top": 0.4804,
+    "bottom": 0.4865,
+    "cells": [
+     {
+      "text": "–",
+      "left": 0.6769,
+      "right": 0.6837
+     }
+    ]
+   },
+   {
+    "top": 0.4945,
+    "bottom": 0.504,
+    "cells": [
+     {
+      "text": "Part II",
+      "left": 0.1752,
+      "right": 0.2112
+     },
+     {
+      "text": "Certification",
+      "left": 0.2375,
+      "right": 0.309
+     }
+    ]
+   },
+   {
+    "top": 0.5068,
+    "bottom": 0.5149,
+    "cells": [
+     {
+      "text": "Under penalties of perjury, I certify that:",
+      "left": 0.1709,
+      "right": 0.342
+     }
+    ]
+   },
+   {
+    "top": 0.5182,
+    "bottom": 0.5262,
+    "cells": [
+     {
+      "text": "1. The number shown on this form is my correct taxpayer identification number (or I am waiting for a number to be issued to me); and",
+      "left": 0.1709,
+      "right": 0.7478
+     }
+    ]
+   },
+   {
+    "top": 0.5272,
+    "bottom": 0.5352,
+    "cells": [
+     {
+      "text": "2. I am not subject to backup withholding because: (a) I am exempt from backup withholding, or (b) I have not been notified by the Internal Revenue",
+      "left": 0.1709,
+      "right": 0.8102
+     }
+    ]
+   },
+   {
+    "top": 0.5361,
+    "bottom": 0.5442,
+    "cells": [
+     {
+      "text": "Service (IRS) that I am subject to backup withholding as a result of a failure to report all interest or dividends, or (c) the IRS has notified me that I am",
+      "left": 0.1813,
+      "right": 0.8212
+     }
+    ]
+   },
+   {
+    "top": 0.5442,
+    "bottom": 0.5522,
+    "cells": [
+     {
+      "text": "no longer subject to backup withholding; and",
+      "left": 0.1813,
+      "right": 0.3781
+     }
+    ]
+   },
+   {
+    "top": 0.5565,
+    "bottom": 0.5645,
+    "cells": [
+     {
+      "text": "3. I am a U.S. citizen or other U.S. person (defined below); and",
+      "left": 0.1709,
+      "right": 0.4422
+     }
+    ]
+   },
+   {
+    "top": 0.5678,
+    "bottom": 0.5758,
+    "cells": [
+     {
+      "text": "4. The FATCA code(s) entered on this form (if any) indicating that I am exempt from FATCA reporting is correct.",
+      "left": 0.1709,
+      "right": 0.6513
+     }
+    ]
+   },
+   {
+    "top": 0.5791,
+    "bottom": 0.5872,
+    "cells": [
+     {
+      "text": "Certification instructions. You must cross out item 2 above if you have been notified by the IRS that you are currently subject to backup withholding because",
+      "left": 0.1709,
+      "right": 0.8242
+     }
+    ]
+   },
+   {
+    "top": 0.5876,
+    "bottom": 0.5957,
+    "cells": [
+     {
+      "text": "you have failed to report all interest and dividends on your tax return. For real estate transactions, item 2 does not apply. For mortgage interest paid,",
+      "left": 0.1709,
+      "right": 0.7808
+     }
+    ]
+   },
+   {
+    "top": 0.5961,
+    "bottom": 0.6042,
+    "cells": [
+     {
+      "text": "acquisition or abandonment of secured property, cancellation of debt, contributions to an individual retirement arrangement (IRA), and generally, payments",
+      "left": 0.1709,
+      "right": 0.8187
+     }
+    ]
+   },
+   {
+    "top": 0.6047,
+    "bottom": 0.6127,
+    "cells": [
+     {
+      "text": "other than interest and dividends, you are not required to sign the certification, but you must provide your correct TIN. See the instructions for Part II, later.",
+      "left": 0.1709,
+      "right": 0.8059
+     }
+    ]
+   },
+   {
+    "top": 0.6184,
+    "bottom": 0.6387,
+    "cells": [
+     {
+      "text": "Sign Here",
+      "left": 0.1709,
+      "right": 0.1984
+     },
+     {
+      "text": "Signature of U.S. person ►",
+      "left": 0.2216,
+      "right": 0.2778
+     },
+     {
+      "text": "Date ►",
+      "left": 0.5963,
+      "right": 0.6244
+     }
+    ]
+   },
+   {
+    "top": 0.6467,
+    "bottom": 0.6547,
+    "cells": [
+     {
+      "text": "• Form 1099-DIV (dividends, including those from stocks or mutual",
+      "left": 0.5113,
+      "right": 0.801
+     }
+    ]
+   },
+   {
+    "top": 0.6467,
+    "bottom": 0.6599,
+    "cells": [
+     {
+      "text": "General Instructions",
+      "left": 0.1709,
+      "right": 0.3353
+     }
+    ]
+   },
+   {
+    "top": 0.6547,
+    "bottom": 0.6623,
+    "cells": [
+     {
+      "text": "funds)",
+      "left": 0.5113,
+      "right": 0.5382
+     }
+    ]
+   },
+   {
+    "top": 0.6637,
+    "bottom": 0.6718,
+    "cells": [
+     {
+      "text": "Section references are to the Internal Revenue Code unless otherwise",
+      "left": 0.1709,
+      "right": 0.4734
+     }
+    ]
+   },
+   {
+    "top": 0.6661,
+    "bottom": 0.6741,
+    "cells": [
+     {
+      "text": "• Form 1099-MISC (various types of income, prizes, awards, or gross",
+      "left": 0.5113,
+      "right": 0.8114
+     }
+    ]
+   },
+   {
+    "top": 0.6722,
+    "bottom": 0.6793,
+    "cells": [
+     {
+      "text": "noted.",
+      "left": 0.1709,
+      "right": 0.1984
+     }
+    ]
+   },
+   {
+    "top": 0.6751,
+    "bottom": 0.6831,
+    "cells": [
+     {
+      "text": "proceeds)",
+      "left": 0.5113,
+      "right": 0.5541
+     }
+    ]
+   },
+   {
+    "top": 0.6836,
+    "bottom": 0.6916,
+    "cells": [
+     {
+      "text": "Future developments. For the latest information about developments",
+      "left": 0.1709,
+      "right": 0.4746
+     }
+    ]
+   },
+   {
+    "top": 0.6859,
+    "bottom": 0.694,
+    "cells": [
+     {
+      "text": "• Form 1099-B (stock or mutual fund sales and certain other",
+      "left": 0.5113,
+      "right": 0.7723
+     }
+    ]
+   },
+   {
+    "top": 0.6921,
+    "bottom": 0.7001,
+    "cells": [
+     {
+      "text": "related to Form W-9 and its instructions, such as legislation enacted",
+      "left": 0.1709,
+      "right": 0.471
+     }
+    ]
+   },
+   {
+    "top": 0.6949,
+    "bottom": 0.7029,
+    "cells": [
+     {
+      "text": "transactions by brokers)",
+      "left": 0.5113,
+      "right": 0.6164
+     }
+    ]
+   },
+   {
+    "top": 0.7006,
+    "bottom": 0.7086,
+    "cells": [
+     {
+      "text": "after they were published, go to www.irs.gov/FormW9.",
+      "left": 0.1709,
+      "right": 0.4068
+     }
+    ]
+   },
+   {
+    "top": 0.7062,
+    "bottom": 0.7143,
+    "cells": [
+     {
+      "text": "• Form 1099-S (proceeds from real estate transactions)",
+      "left": 0.5113,
+      "right": 0.7509
+     }
+    ]
+   },
+   {
+    "top": 0.7138,
+    "bottom": 0.7261,
+    "cells": [
+     {
+      "text": "Purpose of Form",
+      "left": 0.1709,
+      "right": 0.2876
+     }
+    ]
+   },
+   {
+    "top": 0.7171,
+    "bottom": 0.7251,
+    "cells": [
+     {
+      "text": "• Form 1099-K (merchant card and third party network transactions)",
+      "left": 0.5113,
+      "right": 0.8065
+     }
+    ]
+   },
+   {
+    "top": 0.728,
+    "bottom": 0.736,
+    "cells": [
+     {
+      "text": "• Form 1098 (home mortgage interest), 1098-E (student loan interest),",
+      "left": 0.5113,
+      "right": 0.8126
+     }
+    ]
+   },
+   {
+    "top": 0.7289,
+    "bottom": 0.737,
+    "cells": [
+     {
+      "text": "An individual or entity (Form W-9 requester) who is required to file an",
+      "left": 0.1709,
+      "right": 0.4685
+     }
+    ]
+   },
+   {
+    "top": 0.737,
+    "bottom": 0.745,
+    "cells": [
+     {
+      "text": "1098-T (tuition)",
+      "left": 0.5113,
+      "right": 0.5773
+     }
+    ]
+   },
+   {
+    "top": 0.7379,
+    "bottom": 0.7459,
+    "cells": [
+     {
+      "text": "information return with the IRS must obtain your correct taxpayer",
+      "left": 0.1709,
+      "right": 0.4526
+     }
+    ]
+   },
+   {
+    "top": 0.7464,
+    "bottom": 0.7544,
+    "cells": [
+     {
+      "text": "identification number (TIN) which may be your social security number",
+      "left": 0.1709,
+      "right": 0.4697
+     }
+    ]
+   },
+   {
+    "top": 0.7478,
+    "bottom": 0.7559,
+    "cells": [
+     {
+      "text": "• Form 1099-C (canceled debt)",
+      "left": 0.5113,
+      "right": 0.647
+     }
+    ]
+   },
+   {
+    "top": 0.7549,
+    "bottom": 0.763,
+    "cells": [
+     {
+      "text": "(SSN), individual taxpayer identification number (ITIN), adoption",
+      "left": 0.1709,
+      "right": 0.4459
+     }
+    ]
+   },
+   {
+    "top": 0.7587,
+    "bottom": 0.7667,
+    "cells": [
+     {
+      "text": "• Form 1099-A (acquisition or abandonment of secured property)",
+      "left": 0.5113,
+      "right": 0.7882
+     }
+    ]
+   },
+   {
+    "top": 0.7634,
+    "bottom": 0.7715,
+    "cells": [
+     {
+      "text": "taxpayer identification number (ATIN), or employer identification number",
+      "left": 0.1709,
+      "right": 0.4832
+     }
+    ]
+   },
+   {
+    "top": 0.7705,
+    "bottom": 0.7785,
+    "cells": [
+     {
+      "text": "Use Form W-9 only if you are a U.S. person (including a resident",
+      "left": 0.5199,
+      "right": 0.7992
+     }
+    ]
+   },
+   {
+    "top": 0.7715,
+    "bottom": 0.7795,
+    "cells": [
+     {
+      "text": "(EIN), to report on an information return the amount paid to you, or other",
+      "left": 0.1709,
+      "right": 0.4838
+     }
+    ]
+   },
+   {
+    "top": 0.7795,
+    "bottom": 0.7875,
+    "cells": [
+     {
+      "text": "alien), to provide your correct TIN.",
+      "left": 0.5113,
+      "right": 0.6586
+     }
+    ]
+   },
+   {
+    "top": 0.78,
+    "bottom": 0.788,
+    "cells": [
+     {
+      "text": "amount reportable on an information return. Examples of information",
+      "left": 0.1709,
+      "right": 0.4661
+     }
+    ]
+   },
+   {
+    "top": 0.7885,
+    "bottom": 0.7965,
+    "cells": [
+     {
+      "text": "returns include, but are not limited to, the following.",
+      "left": 0.1709,
+      "right": 0.394
+     }
+    ]
+   },
+   {
+    "top": 0.7899,
+    "bottom": 0.7979,
+    "cells": [
+     {
+      "text": "If you do not return Form W-9 to the requester with a TIN, you might",
+      "left": 0.5199,
+      "right": 0.8157
+     }
+    ]
+   },
+   {
+    "top": 0.7989,
+    "bottom": 0.8069,
+    "cells": [
+     {
+      "text": "be subject to backup withholding. See What is backup withholding,",
+      "left": 0.5113,
+      "right": 0.8034
+     }
+    ]
+   },
+   {
+    "top": 0.7998,
+    "bottom": 0.8078,
+    "cells": [
+     {
+      "text": "• Form 1099-INT (interest earned or paid)",
+      "left": 0.1709,
+      "right": 0.35
+     }
+    ]
+   },
+   {
+    "top": 0.8074,
+    "bottom": 0.8145,
+    "cells": [
+     {
+      "text": "later.",
+      "left": 0.5113,
+      "right": 0.5321
+     }
+    ]
+   },
+   {
+    "top": 0.8211,
+    "bottom": 0.8305,
+    "cells": [
+     {
+      "text": "Cat. No. 10231X",
+      "left": 0.4092,
+      "right": 0.4734
+     },
+     {
+      "text": "Form W-9 (Rev. 10-2018)",
+      "left": 0.7215,
+      "right": 0.8254
+     }
+    ]
+   }
+  ],
+  "proposal-766": [
+   {
+    "top": 0.1473,
+    "bottom": 0.1591,
+    "cells": [
+     {
+      "text": "RFP 2024-4-CC | DOCUMENT MANAGEMENT SYSTEM",
+      "left": 0.1539,
+      "right": 0.4783
+     }
+    ]
+   },
+   {
+    "top": 0.2727,
+    "bottom": 0.2845,
+    "cells": [
+     {
+      "text": "ATTACHMENT A",
+      "left": 0.475,
+      "right": 0.577
+     }
+    ]
+   },
+   {
+    "top": 0.2876,
+    "bottom": 0.2993,
+    "cells": [
+     {
+      "text": "(Page 5 of 5)",
+      "left": 0.4896,
+      "right": 0.5631
+     }
+    ]
+   },
+   {
+    "top": 0.3198,
+    "bottom": 0.3336,
+    "cells": [
+     {
+      "text": "COST PROPOSAL SHEET",
+      "left": 0.4273,
+      "right": 0.6247
+     }
+    ]
+   },
+   {
+    "top": 0.3372,
+    "bottom": 0.3505,
+    "cells": [
+     {
+      "text": "FOR",
+      "left": 0.5094,
+      "right": 0.5432
+     }
+    ]
+   },
+   {
+    "top": 0.3546,
+    "bottom": 0.3679,
+    "cells": [
+     {
+      "text": "DOCUMENT MANAGEMENT SYSTEM",
+      "left": 0.383,
+      "right": 0.669
+     }
+    ]
+   },
+   {
+    "top": 0.372,
+    "bottom": 0.3869,
+    "cells": [
+     {
+      "text": "MUST BE SUBMITTED IN A SEPARATE, SEALED ENVELOPE",
+      "left": 0.2916,
+      "right": 0.7604
+     }
+    ]
+   },
+   {
+    "top": 0.4068,
+    "bottom": 0.4268,
+    "cells": [
+     {
+      "text": "Software Licensing",
+      "left": 0.4287,
+      "right": 0.6233
+     }
+    ]
+   },
+   {
+    "top": 0.4309,
+    "bottom": 0.4483,
+    "cells": [
+     {
+      "text": "Item Description",
+      "left": 0.2797,
+      "right": 0.4412
+     },
+     {
+      "text": "Unit Cost",
+      "left": 0.5439,
+      "right": 0.6346
+     },
+     {
+      "text": "Quantity",
+      "left": 0.6525,
+      "right": 0.7386
+     },
+     {
+      "text": "Total Cost",
+      "left": 0.7571,
+      "right": 0.8564
+     }
+    ]
+   },
+   {
+    "top": 0.4555,
+    "bottom": 0.4723,
+    "cells": [
+     {
+      "text": "DMS Software License (Per User)",
+      "left": 0.1949,
+      "right": 0.52
+     },
+     {
+      "text": "$ 747.00",
+      "left": 0.5426,
+      "right": 0.5995
+     },
+     {
+      "text": "8",
+      "left": 0.6915,
+      "right": 0.6995
+     },
+     {
+      "text": "$ 5,976.00",
+      "left": 0.7551,
+      "right": 0.8233
+     }
+    ]
+   },
+   {
+    "top": 0.4795,
+    "bottom": 0.5,
+    "cells": [
+     {
+      "text": "Annual Maintenance Fee",
+      "left": 0.1949,
+      "right": 0.4366
+     },
+     {
+      "text": "$ Included in per user license cost",
+      "left": 0.5426,
+      "right": 0.6419
+     },
+     {
+      "text": "-",
+      "left": 0.6929,
+      "right": 0.6968
+     },
+     {
+      "text": "$ Included in per user license cost",
+      "left": 0.7551,
+      "right": 0.8525
+     }
+    ]
+   },
+   {
+    "top": 0.5056,
+    "bottom": 0.5225,
+    "cells": [
+     {
+      "text": "Laserfiche Participant(Read-Only)",
+      "left": 0.1949,
+      "right": 0.5306
+     },
+     {
+      "text": "$ 108.00",
+      "left": 0.5426,
+      "right": 0.5988
+     },
+     {
+      "text": "8",
+      "left": 0.6915,
+      "right": 0.6995
+     },
+     {
+      "text": "$ 864.00",
+      "left": 0.7551,
+      "right": 0.8121
+     }
+    ]
+   },
+   {
+    "top": 0.5307,
+    "bottom": 0.5476,
+    "cells": [
+     {
+      "text": "Public Portal (Up to 1,000)",
+      "left": 0.1989,
+      "right": 0.4558
+     },
+     {
+      "text": "$ 600.00",
+      "left": 0.5426,
+      "right": 0.5988
+     },
+     {
+      "text": "1",
+      "left": 0.6922,
+      "right": 0.6982
+     },
+     {
+      "text": "$ 600.00",
+      "left": 0.7551,
+      "right": 0.8121
+     }
+    ]
+   },
+   {
+    "top": 0.5537,
+    "bottom": 0.5711,
+    "cells": [
+     {
+      "text": "Laserfiche Records Management",
+      "left": 0.2022,
+      "right": 0.5187
+     },
+     {
+      "text": "$ 5,750.00",
+      "left": 0.5426,
+      "right": 0.6094
+     },
+     {
+      "text": "1",
+      "left": 0.6922,
+      "right": 0.6982
+     },
+     {
+      "text": "$ 5,750.00",
+      "left": 0.7551,
+      "right": 0.8233
+     }
+    ]
+   },
+   {
+    "top": 0.5788,
+    "bottom": 0.5957,
+    "cells": [
+     {
+      "text": "Advanced Audit Trail",
+      "left": 0.2022,
+      "right": 0.4128
+     },
+     {
+      "text": "$ 2,875.00",
+      "left": 0.5426,
+      "right": 0.6094
+     },
+     {
+      "text": "1",
+      "left": 0.6922,
+      "right": 0.6982
+     },
+     {
+      "text": "$ 2,875.00",
+      "left": 0.7551,
+      "right": 0.8233
+     }
+    ]
+   },
+   {
+    "top": 0.6044,
+    "bottom": 0.6213,
+    "cells": [
+     {
+      "text": "Subtotal",
+      "left": 0.1949,
+      "right": 0.2757
+     },
+     {
+      "text": "$ 16,065.00",
+      "left": 0.7551,
+      "right": 0.8313
+     }
+    ]
+   },
+   {
+    "top": 0.6576,
+    "bottom": 0.6786,
+    "cells": [
+     {
+      "text": "Implementation Services",
+      "left": 0.4002,
+      "right": 0.6525
+     }
+    ]
+   },
+   {
+    "top": 0.6827,
+    "bottom": 0.7001,
+    "cells": [
+     {
+      "text": "Item Description",
+      "left": 0.275,
+      "right": 0.4359
+     },
+     {
+      "text": "Unit Cost",
+      "left": 0.5353,
+      "right": 0.6267
+     },
+     {
+      "text": "Quantity",
+      "left": 0.6478,
+      "right": 0.7339
+     },
+     {
+      "text": "Total Cost",
+      "left": 0.7564,
+      "right": 0.8558
+     }
+    ]
+   },
+   {
+    "top": 0.7068,
+    "bottom": 0.7237,
+    "cells": [
+     {
+      "text": "Initial Setup and Configuration",
+      "left": 0.1949,
+      "right": 0.4975
+     },
+     {
+      "text": "$ 165.00",
+      "left": 0.532,
+      "right": 0.5902
+     },
+     {
+      "text": "40",
+      "left": 0.6829,
+      "right": 0.6988
+     },
+     {
+      "text": "$ 6,600.00",
+      "left": 0.7525,
+      "right": 0.8207
+     }
+    ]
+   },
+   {
+    "top": 0.7308,
+    "bottom": 0.7483,
+    "cells": [
+     {
+      "text": "Data Migration",
+      "left": 0.1949,
+      "right": 0.3439
+     },
+     {
+      "text": "$ 150.00",
+      "left": 0.532,
+      "right": 0.5902
+     },
+     {
+      "text": "40",
+      "left": 0.6829,
+      "right": 0.6988
+     },
+     {
+      "text": "$ 6,000.00",
+      "left": 0.7525,
+      "right": 0.8207
+     }
+    ]
+   },
+   {
+    "top": 0.7554,
+    "bottom": 0.7723,
+    "cells": [
+     {
+      "text": "Customization (Per Hour)",
+      "left": 0.1949,
+      "right": 0.4465
+     },
+     {
+      "text": "$ 165.00",
+      "left": 0.532,
+      "right": 0.5902
+     },
+     {
+      "text": "20",
+      "left": 0.6829,
+      "right": 0.6988
+     },
+     {
+      "text": "$ 3,300.00",
+      "left": 0.7525,
+      "right": 0.8207
+     }
+    ]
+   },
+   {
+    "top": 0.78,
+    "bottom": 0.7969,
+    "cells": [
+     {
+      "text": "Training (Per Session)",
+      "left": 0.1949,
+      "right": 0.4101
+     },
+     {
+      "text": "$ 400.00",
+      "left": 0.532,
+      "right": 0.5896
+     },
+     {
+      "text": "4",
+      "left": 0.6869,
+      "right": 0.6949
+     },
+     {
+      "text": "$ 1,600.00",
+      "left": 0.7525,
+      "right": 0.8207
+     }
+    ]
+   },
+   {
+    "top": 0.8046,
+    "bottom": 0.822,
+    "cells": [
+     {
+      "text": "Project Management",
+      "left": 0.1949,
+      "right": 0.3969
+     },
+     {
+      "text": "$ 175.00",
+      "left": 0.532,
+      "right": 0.5889
+     },
+     {
+      "text": "40",
+      "left": 0.6829,
+      "right": 0.6988
+     },
+     {
+      "text": "$ 7,000.00",
+      "left": 0.7525,
+      "right": 0.8207
+     }
+    ]
+   },
+   {
+    "top": 0.8286,
+    "bottom": 0.8445,
+    "cells": [
+     {
+      "text": "$ -",
+      "left": 0.532,
+      "right": 0.5512
+     },
+     {
+      "text": "-",
+      "left": 0.6889,
+      "right": 0.6935
+     },
+     {
+      "text": "$ -",
+      "left": 0.7525,
+      "right": 0.7703
+     }
+    ]
+   },
+   {
+    "top": 0.8506,
+    "bottom": 0.868,
+    "cells": [
+     {
+      "text": "Subtotal",
+      "left": 0.1956,
+      "right": 0.2764
+     },
+     {
+      "text": "$ -",
+      "left": 0.532,
+      "right": 0.5512
+     },
+     {
+      "text": "-",
+      "left": 0.6889,
+      "right": 0.6935
+     },
+     {
+      "text": "$ 24,500.00",
+      "left": 0.7525,
+      "right": 0.828
+     }
+    ]
+   },
+   {
+    "top": 0.8824,
+    "bottom": 0.8947,
+    "cells": [
+     {
+      "text": "Page 45 of 62",
+      "left": 0.4863,
+      "right": 0.5657
+     }
+    ]
+   }
+  ],
+  "proposal-767": [
+   {
+    "top": 0.1239,
+    "bottom": 0.1357,
+    "cells": [
+     {
+      "text": "RFP 2024-4-CC | DOCUMENT MANAGEMENT SYSTEM",
+      "left": 0.1525,
+      "right": 0.4759
+     }
+    ]
+   },
+   {
+    "top": 0.2506,
+    "bottom": 0.2711,
+    "cells": [
+     {
+      "text": "Support and Maintenance",
+      "left": 0.3913,
+      "right": 0.6545
+     }
+    ]
+   },
+   {
+    "top": 0.2757,
+    "bottom": 0.2925,
+    "cells": [
+     {
+      "text": "Item Description",
+      "left": 0.2715,
+      "right": 0.4323
+     },
+     {
+      "text": "Unit Cost",
+      "left": 0.5308,
+      "right": 0.6214
+     },
+     {
+      "text": "Quantity",
+      "left": 0.6452,
+      "right": 0.7312
+     },
+     {
+      "text": "Total Cost",
+      "left": 0.7557,
+      "right": 0.8549
+     }
+    ]
+   },
+   {
+    "top": 0.2941,
+    "bottom": 0.313,
+    "cells": [
+     {
+      "text": "Technical Support (Per Hour)",
+      "left": 0.1935,
+      "right": 0.4819
+     },
+     {
+      "text": "$ Included in per user license cost",
+      "left": 0.5255,
+      "right": 0.6234
+     },
+     {
+      "text": "Included in per user license cost",
+      "left": 0.6373,
+      "right": 0.7359
+     },
+     {
+      "text": "$ Included in per user license cost",
+      "left": 0.7504,
+      "right": 0.8615
+     }
+    ]
+   },
+   {
+    "top": 0.3145,
+    "bottom": 0.3329,
+    "cells": [
+     {
+      "text": "Annual Support Package",
+      "left": 0.1935,
+      "right": 0.4336
+     },
+     {
+      "text": "$ Included in per user license cost",
+      "left": 0.5255,
+      "right": 0.6234
+     },
+     {
+      "text": "Included in per user license cost",
+      "left": 0.6373,
+      "right": 0.7359
+     },
+     {
+      "text": "$ Included in per user license cost",
+      "left": 0.7504,
+      "right": 0.8615
+     }
+    ]
+   },
+   {
+    "top": 0.3355,
+    "bottom": 0.3533,
+    "cells": [
+     {
+      "text": "System Upgrades and Updates",
+      "left": 0.1935,
+      "right": 0.4852
+     },
+     {
+      "text": "$ Included in per user license cost",
+      "left": 0.5255,
+      "right": 0.6221
+     },
+     {
+      "text": "Included in per user license cost",
+      "left": 0.6373,
+      "right": 0.7359
+     },
+     {
+      "text": "$ Included in per user license cost",
+      "left": 0.7504,
+      "right": 0.8615
+     }
+    ]
+   },
+   {
+    "top": 0.3564,
+    "bottom": 0.3723,
+    "cells": [
+     {
+      "text": "$ -",
+      "left": 0.5255,
+      "right": 0.5877
+     },
+     {
+      "text": "-",
+      "left": 0.6856,
+      "right": 0.6909
+     },
+     {
+      "text": "$ -",
+      "left": 0.7504,
+      "right": 0.7683
+     }
+    ]
+   },
+   {
+    "top": 0.3769,
+    "bottom": 0.3927,
+    "cells": [
+     {
+      "text": "$ -",
+      "left": 0.5255,
+      "right": 0.5877
+     },
+     {
+      "text": "-",
+      "left": 0.6856,
+      "right": 0.6909
+     },
+     {
+      "text": "$ -",
+      "left": 0.7504,
+      "right": 0.7683
+     }
+    ]
+   },
+   {
+    "top": 0.3973,
+    "bottom": 0.4131,
+    "cells": [
+     {
+      "text": "$ -",
+      "left": 0.5255,
+      "right": 0.5877
+     },
+     {
+      "text": "-",
+      "left": 0.6856,
+      "right": 0.6909
+     },
+     {
+      "text": "$ -",
+      "left": 0.7504,
+      "right": 0.7683
+     }
+    ]
+   },
+   {
+    "top": 0.4188,
+    "bottom": 0.4351,
+    "cells": [
+     {
+      "text": "Subtotal",
+      "left": 0.1935,
+      "right": 0.2742
+     },
+     {
+      "text": "$ -",
+      "left": 0.7504,
+      "right": 0.7683
+     }
+    ]
+   },
+   {
+    "top": 0.4806,
+    "bottom": 0.5005,
+    "cells": [
+     {
+      "text": "Value-Added Products or Services",
+      "left": 0.3476,
+      "right": 0.6982
+     }
+    ]
+   },
+   {
+    "top": 0.5056,
+    "bottom": 0.5225,
+    "cells": [
+     {
+      "text": "Item Description",
+      "left": 0.2259,
+      "right": 0.3866
+     },
+     {
+      "text": "Unit Cost",
+      "left": 0.4548,
+      "right": 0.5454
+     },
+     {
+      "text": "Quantity",
+      "left": 0.5989,
+      "right": 0.6843
+     },
+     {
+      "text": "Total Cost",
+      "left": 0.7398,
+      "right": 0.8391
+     }
+    ]
+   },
+   {
+    "top": 0.5255,
+    "bottom": 0.5429,
+    "cells": [
+     {
+      "text": "Laserfiche Public Portal Upto 10,000 Views Per Month (Allows External users to view documents in read-only mode)",
+      "left": 0.1895,
+      "right": 0.4217
+     },
+     {
+      "text": "$ 4,200.00",
+      "left": 0.4349,
+      "right": 0.503
+     },
+     {
+      "text": "1",
+      "left": 0.638,
+      "right": 0.6446
+     },
+     {
+      "text": "$ 4,200.00",
+      "left": 0.7187,
+      "right": 0.7861
+     }
+    ]
+   },
+   {
+    "top": 0.546,
+    "bottom": 0.5634,
+    "cells": [
+     {
+      "text": "Laserfiche Forms Portal - Upto 1,000 Submissions Per Month (Allows External users to submit forms processes)",
+      "left": 0.1895,
+      "right": 0.419
+     },
+     {
+      "text": "$ 1,800.00",
+      "left": 0.4349,
+      "right": 0.5017
+     },
+     {
+      "text": "1",
+      "left": 0.638,
+      "right": 0.6446
+     },
+     {
+      "text": "$ 1,800.00",
+      "left": 0.7187,
+      "right": 0.7861
+     }
+    ]
+   },
+   {
+    "top": 0.5664,
+    "bottom": 0.5838,
+    "cells": [
+     {
+      "text": "Laserfiche Forms Portal - Upto 10,000 Submissions Per Month (Allows External users to submit forms processes)",
+      "left": 0.1895,
+      "right": 0.4237
+     },
+     {
+      "text": "$ 4,400.00",
+      "left": 0.4349,
+      "right": 0.5017
+     },
+     {
+      "text": "1",
+      "left": 0.638,
+      "right": 0.6446
+     },
+     {
+      "text": "$ 4,400.00",
+      "left": 0.7187,
+      "right": 0.7861
+     }
+    ]
+   },
+   {
+    "top": 0.5869,
+    "bottom": 0.6042,
+    "cells": [
+     {
+      "text": "Laserfiche SDK",
+      "left": 0.1895,
+      "right": 0.249
+     },
+     {
+      "text": "$ 1,220.00",
+      "left": 0.4349,
+      "right": 0.5017
+     },
+     {
+      "text": "1",
+      "left": 0.638,
+      "right": 0.6446
+     },
+     {
+      "text": "$ 1,220.00",
+      "left": 0.7187,
+      "right": 0.7861
+     }
+    ]
+   },
+   {
+    "top": 0.6078,
+    "bottom": 0.6242,
+    "cells": [
+     {
+      "text": "$",
+      "left": 0.4349,
+      "right": 0.4455
+     },
+     {
+      "text": "$",
+      "left": 0.7187,
+      "right": 0.7293
+     }
+    ]
+   },
+   {
+    "top": 0.6283,
+    "bottom": 0.6446,
+    "cells": [
+     {
+      "text": "$",
+      "left": 0.4349,
+      "right": 0.4455
+     },
+     {
+      "text": "$",
+      "left": 0.7187,
+      "right": 0.7293
+     }
+    ]
+   },
+   {
+    "top": 0.6492,
+    "bottom": 0.6656,
+    "cells": [
+     {
+      "text": "$",
+      "left": 0.4349,
+      "right": 0.4455
+     },
+     {
+      "text": "$",
+      "left": 0.7187,
+      "right": 0.7293
+     }
+    ]
+   },
+   {
+    "top": 0.6696,
+    "bottom": 0.686,
+    "cells": [
+     {
+      "text": "$",
+      "left": 0.4349,
+      "right": 0.4455
+     },
+     {
+      "text": "$",
+      "left": 0.7187,
+      "right": 0.7293
+     }
+    ]
+   },
+   {
+    "top": 0.6901,
+    "bottom": 0.7064,
+    "cells": [
+     {
+      "text": "$",
+      "left": 0.4349,
+      "right": 0.4455
+     },
+     {
+      "text": "$",
+      "left": 0.7187,
+      "right": 0.7293
+     }
+    ]
+   },
+   {
+    "top": 0.7105,
+    "bottom": 0.7269,
+    "cells": [
+     {
+      "text": "$",
+      "left": 0.4349,
+      "right": 0.4455
+     },
+     {
+      "text": "$",
+      "left": 0.7187,
+      "right": 0.7293
+     }
+    ]
+   },
+   {
+    "top": 0.731,
+    "bottom": 0.7473,
+    "cells": [
+     {
+      "text": "Subtotal",
+      "left": 0.1935,
+      "right": 0.2742
+     },
+     {
+      "text": "$ 11,620.00",
+      "left": 0.7187,
+      "right": 0.7934
+     }
+    ]
+   },
+   {
+    "top": 0.8541,
+    "bottom": 0.8664,
+    "cells": [
+     {
+      "text": "Page 46 of 62",
+      "left": 0.4839,
+      "right": 0.5626
+     }
+    ]
+   }
+  ],
+  "proposal-768": [
+   {
+    "top": 0.1284,
+    "bottom": 0.1403,
+    "cells": [
+     {
+      "text": "RFP 2024-4-CC | DOCUMENT MANAGEMENT SYSTEM",
+      "left": 0.154,
+      "right": 0.4833
+     }
+    ]
+   },
+   {
+    "top": 0.2021,
+    "bottom": 0.2229,
+    "cells": [
+     {
+      "text": "Total Cost Summary",
+      "left": 0.4248,
+      "right": 0.6365
+     }
+    ]
+   },
+   {
+    "top": 0.2271,
+    "bottom": 0.2447,
+    "cells": [
+     {
+      "text": "Cost Category",
+      "left": 0.3771,
+      "right": 0.5162
+     },
+     {
+      "text": "Total Cost",
+      "left": 0.7386,
+      "right": 0.8394
+     }
+    ]
+   },
+   {
+    "top": 0.2541,
+    "bottom": 0.2686,
+    "cells": [
+     {
+      "text": "Year 1",
+      "left": 0.4981,
+      "right": 0.5626
+     }
+    ]
+   },
+   {
+    "top": 0.2801,
+    "bottom": 0.2977,
+    "cells": [
+     {
+      "text": "Software Licensing",
+      "left": 0.1957,
+      "right": 0.3825
+     },
+     {
+      "text": "$ 16,065.00",
+      "left": 0.7131,
+      "right": 0.7903
+     }
+    ]
+   },
+   {
+    "top": 0.3066,
+    "bottom": 0.3237,
+    "cells": [
+     {
+      "text": "Implementation Services",
+      "left": 0.1957,
+      "right": 0.4369
+     },
+     {
+      "text": "$ 24,500.00",
+      "left": 0.7131,
+      "right": 0.7903
+     }
+    ]
+   },
+   {
+    "top": 0.3341,
+    "bottom": 0.3507,
+    "cells": [
+     {
+      "text": "Support and Maintenance",
+      "left": 0.1957,
+      "right": 0.4504
+     },
+     {
+      "text": "$ -",
+      "left": 0.7131,
+      "right": 0.7312
+     }
+    ]
+   },
+   {
+    "top": 0.3601,
+    "bottom": 0.3767,
+    "cells": [
+     {
+      "text": "Year 1 Total",
+      "left": 0.3859,
+      "right": 0.5081
+     },
+     {
+      "text": "$ 40,565.00",
+      "left": 0.7131,
+      "right": 0.7903
+     }
+    ]
+   },
+   {
+    "top": 0.3871,
+    "bottom": 0.4016,
+    "cells": [
+     {
+      "text": "Year 2",
+      "left": 0.4981,
+      "right": 0.5632
+     }
+    ]
+   },
+   {
+    "top": 0.4131,
+    "bottom": 0.4307,
+    "cells": [
+     {
+      "text": "Software Licensing",
+      "left": 0.1957,
+      "right": 0.3825
+     },
+     {
+      "text": "$ 16,546.95",
+      "left": 0.7131,
+      "right": 0.7903
+     }
+    ]
+   },
+   {
+    "top": 0.4396,
+    "bottom": 0.4567,
+    "cells": [
+     {
+      "text": "Support and Maintenance",
+      "left": 0.1957,
+      "right": 0.4504
+     },
+     {
+      "text": "$ 6,798.00",
+      "left": 0.7131,
+      "right": 0.7823
+     }
+    ]
+   },
+   {
+    "top": 0.466,
+    "bottom": 0.4827,
+    "cells": [
+     {
+      "text": "Year 2 Total",
+      "left": 0.3859,
+      "right": 0.5081
+     },
+     {
+      "text": "$ 23,344.95",
+      "left": 0.7131,
+      "right": 0.7903
+     }
+    ]
+   },
+   {
+    "top": 0.4925,
+    "bottom": 0.5071,
+    "cells": [
+     {
+      "text": "Year 3",
+      "left": 0.4981,
+      "right": 0.5632
+     }
+    ]
+   },
+   {
+    "top": 0.5185,
+    "bottom": 0.5362,
+    "cells": [
+     {
+      "text": "Software Licensing",
+      "left": 0.1957,
+      "right": 0.3825
+     },
+     {
+      "text": "$ 17,043.36",
+      "left": 0.7131,
+      "right": 0.7903
+     }
+    ]
+   },
+   {
+    "top": 0.545,
+    "bottom": 0.5622,
+    "cells": [
+     {
+      "text": "Support and Maintenance",
+      "left": 0.1957,
+      "right": 0.4504
+     },
+     {
+      "text": "$ 7,001.94",
+      "left": 0.7131,
+      "right": 0.7823
+     }
+    ]
+   },
+   {
+    "top": 0.5715,
+    "bottom": 0.5881,
+    "cells": [
+     {
+      "text": "Year 3 Total",
+      "left": 0.3859,
+      "right": 0.5081
+     },
+     {
+      "text": "$ 24,045.30",
+      "left": 0.7131,
+      "right": 0.7924
+     }
+    ]
+   },
+   {
+    "top": 0.6255,
+    "bottom": 0.6479,
+    "cells": [
+     {
+      "text": "Grand Total (Years 1,2,3)",
+      "left": 0.1957,
+      "right": 0.5411
+     },
+     {
+      "text": "$87,955.25",
+      "left": 0.7131,
+      "right": 0.7903
+     }
+    ]
+   },
+   {
+    "top": 0.678,
+    "bottom": 0.6946,
+    "cells": [
+     {
+      "text": "Value-Added Products/Services",
+      "left": 0.1957,
+      "right": 0.5041
+     },
+     {
+      "text": "$ 11,620.00",
+      "left": 0.7131,
+      "right": 0.7903
+     }
+    ]
+   },
+   {
+    "top": 0.7289,
+    "bottom": 0.7461,
+    "cells": [
+     {
+      "text": "Proposer Name: Global Solutions Group, Inc.",
+      "left": 0.1876,
+      "right": 0.6882
+     }
+    ]
+   },
+   {
+    "top": 0.7798,
+    "bottom": 0.7871,
+    "cells": [
+     {
+      "text": "Notes:",
+      "left": 0.1876,
+      "right": 0.2185
+     }
+    ]
+   },
+   {
+    "top": 0.7887,
+    "bottom": 0.7965,
+    "cells": [
+     {
+      "text": "1. Unit prices shall be shown and where there is an error in extension of prices, the unit price shall govern. Prices should be valid for a minimum of 120 days from the proposal submission",
+      "left": 0.1876,
+      "right": 0.8622
+     }
+    ]
+   },
+   {
+    "top": 0.7975,
+    "bottom": 0.8053,
+    "cells": [
+     {
+      "text": "date. Any additional costs not covered in the categories above must be listed separately and clearly explained.",
+      "left": 0.1876,
+      "right": 0.5888
+     }
+    ]
+   },
+   {
+    "top": 0.8162,
+    "bottom": 0.824,
+    "cells": [
+     {
+      "text": "2. Proposer shall include all services and associated fees. Proposer shall itemize all services, including hourly rates for all professional, technical and support personnel, and other charges",
+      "left": 0.1876,
+      "right": 0.8669
+     }
+    ]
+   },
+   {
+    "top": 0.825,
+    "bottom": 0.8323,
+    "cells": [
+     {
+      "text": "related to the completion of the work.",
+      "left": 0.1876,
+      "right": 0.322
+     }
+    ]
+   },
+   {
+    "top": 0.8422,
+    "bottom": 0.85,
+    "cells": [
+     {
+      "text": "3. Alternate proposals will not be considered unless authorized in the RFP document.",
+      "left": 0.1876,
+      "right": 0.5626
+     }
+    ]
+   },
+   {
+    "top": 0.8718,
+    "bottom": 0.8843,
+    "cells": [
+     {
+      "text": "Page 47 of 62",
+      "left": 0.4907,
+      "right": 0.5713
+     }
+    ]
+   }
+  ],
+  "proposal-770": [
+   {
+    "top": 0.0417,
+    "bottom": 0.0534,
+    "cells": [
+     {
+      "text": "Meeting Date: 08/26/2025 Item #19.",
+      "left": 0.7378,
+      "right": 0.946
+     }
+    ]
+   },
+   {
+    "top": 0.9495,
+    "bottom": 0.9593,
+    "cells": [
+     {
+      "text": "770",
+      "left": 0.9241,
+      "right": 0.946
+     }
+    ]
+   }
+  ],
+  "contract-724": [
+   {
+    "top": 0.4233,
+    "bottom": 0.4367,
+    "cells": [
+     {
+      "text": "Corporation",
+      "left": 0.4707,
+      "right": 0.5573
+     }
+    ]
+   },
+   {
+    "top": 0.4311,
+    "bottom": 0.4876,
+    "cells": [
+     {
+      "text": "[signature]",
+      "left": 0.1253,
+      "right": 0.3213
+     },
+     {
+      "text": "By: [signature]",
+      "left": 0.4707,
+      "right": 0.798
+     }
+    ]
+   },
+   {
+    "top": 0.4706,
+    "bottom": 0.4845,
+    "cells": [
+     {
+      "text": "Signature",
+      "left": 0.118,
+      "right": 0.1867
+     }
+    ]
+   },
+   {
+    "top": 0.485,
+    "bottom": 0.4984,
+    "cells": [
+     {
+      "text": "Name: Lisa Salvador",
+      "left": 0.4707,
+      "right": 0.6153
+     }
+    ]
+   },
+   {
+    "top": 0.7631,
+    "bottom": 0.7785,
+    "cells": [
+     {
+      "text": "and County aforesaid on this 3rd day of June, 2025.",
+      "left": 0.118,
+      "right": 0.67
+     }
+    ]
+   },
+   {
+    "top": 0.7759,
+    "bottom": 0.8232,
+    "cells": [
+     {
+      "text": "[signature]",
+      "left": 0.412,
+      "right": 0.766
+     }
+    ]
+   },
+   {
+    "top": 0.815,
+    "bottom": 0.8288,
+    "cells": [
+     {
+      "text": "NOTARY PUBLIC",
+      "left": 0.53,
+      "right": 0.6827
+     }
+    ]
+   },
+   {
+    "top": 0.8988,
+    "bottom": 0.9157,
+    "cells": [
+     {
+      "text": "RANDOLPH BURBACH",
+      "left": 0.5433,
+      "right": 0.716
+     }
+    ]
+   },
+   {
+    "top": 0.9131,
+    "bottom": 0.9286,
+    "cells": [
+     {
+      "text": "NOTARY PUBLIC, MICHIGAN",
+      "left": 0.5407,
+      "right": 0.7187
+     }
+    ]
+   },
+   {
+    "top": 0.9265,
+    "bottom": 0.9404,
+    "cells": [
+     {
+      "text": "COUNTY OF WAYNE",
+      "left": 0.564,
+      "right": 0.6913
+     }
+    ]
+   },
+   {
+    "top": 0.9358,
+    "bottom": 0.9527,
+    "cells": [
+     {
+      "text": "My Commission Expires 08/24/2025",
+      "left": 0.52,
+      "right": 0.7313
+     }
+    ]
+   },
+   {
+    "top": 0.9491,
+    "bottom": 0.9599,
+    "cells": [
+     {
+      "text": "724",
+      "left": 0.924,
+      "right": 0.946
+     }
+    ]
+   },
+   {
+    "top": 0.9532,
+    "bottom": 0.9733,
+    "cells": [
+     {
+      "text": "Acting in the County of Oakland",
+      "left": 0.506,
+      "right": 0.7453
+     }
+    ]
+   }
+  ],
+  "contract-732": [
+   {
+    "top": 0.5921,
+    "bottom": 0.695,
+    "cells": [
+     {
+      "text": "Does the system support multi-tier, dynamic fields? For example, field “City” displays values based on the “State” field chosen.",
+      "left": 0.106,
+      "right": 0.2873
+     },
+     {
+      "text": "Yes",
+      "left": 0.378,
+      "right": 0.404
+     },
+     {
+      "text": "Laserfiche supports multi-tier, dynamic fields where the values in one field, such as \"City,\" are dependent on the selection in another field, such as \"State,\" using Laserfiche Forms with Dynamic Field Rules.",
+      "left": 0.4727,
+      "right": 0.8713
+     }
+    ]
+   }
+  ],
+  "contract-745": [
+   {
+    "top": 0.271,
+    "bottom": 0.3547,
+    "cells": [
+     {
+      "text": "Does a version of the system offer an integration with SharePoint?",
+      "left": 0.106,
+      "right": 0.258
+     },
+     {
+      "text": "Yes",
+      "left": 0.378,
+      "right": 0.404
+     },
+     {
+      "text": "Yes, Laserfiche offers integration with SharePoint through its Laserfiche SharePoint Connector, allowing seamless access to Laserfiche’s document management features directly within SharePoint environments.",
+      "left": 0.4727,
+      "right": 0.8567
+     }
+    ]
+   }
+  ],
+  "contract-748": [
+   {
+    "top": 0.605,
+    "bottom": 0.6574,
+    "cells": [
+     {
+      "text": "Are there field access controls limiting users’ ability to see and edit fields?",
+      "left": 0.106,
+      "right": 0.308
+     },
+     {
+      "text": "Yes",
+      "left": 0.378,
+      "right": 0.404
+     },
+     {
+      "text": "Laserfiche enforces field access controls through Laserfiche Field-Level Security settings.",
+      "left": 0.4727,
+      "right": 0.826
+     }
+    ]
+   }
+  ],
+  "contract-751": [
+   {
+    "top": 0.384,
+    "bottom": 0.4504,
+    "cells": [
+     {
+      "text": "Can you upload documents or e-forms and import them into the repository?",
+      "left": 0.106,
+      "right": 0.2627
+     },
+     {
+      "text": "Yes",
+      "left": 0.378,
+      "right": 0.404
+     },
+     {
+      "text": "Users can upload documents or e-forms and import them into the repository using Laserfiche’s Import Agent and Laserfiche Forms features.",
+      "left": 0.4727,
+      "right": 0.8527
+     }
+    ]
+   },
+   {
+    "top": 0.4576,
+    "bottom": 0.5416,
+    "cells": [
+     {
+      "text": "Can you easily create dynamic field rules? For example, selecting YES will display an “Explain” field.",
+      "left": 0.106,
+      "right": 0.296
+     },
+     {
+      "text": "Yes",
+      "left": 0.378,
+      "right": 0.404
+     },
+     {
+      "text": "You/Users can easily create dynamic field rules in Laserfiche Forms Designer, such as displaying an “Explain” field when \"YES\" is selected.",
+      "left": 0.4727,
+      "right": 0.8287
+     }
+    ]
+   }
+  ],
+  "contract-753": [
+   {
+    "top": 0.1599,
+    "bottom": 0.229,
+    "cells": [
+     {
+      "text": "Does you provide a “tasks” page with a list of forms that require your attention?",
+      "left": 0.106,
+      "right": 0.3133
+     },
+     {
+      "text": "Yes",
+      "left": 0.378,
+      "right": 0.404
+     },
+     {
+      "text": "Yes, Laserfiche provides a “Tasks” page with a list of forms requiring attention through its Laserfiche Forms Task Dashboard feature.",
+      "left": 0.4727,
+      "right": 0.8693
+     }
+    ]
+   },
+   {
+    "top": 0.2362,
+    "bottom": 0.298,
+    "cells": [
+     {
+      "text": "Does you provide a “start” page with a list of forms you can initiate?",
+      "left": 0.106,
+      "right": 0.3087
+     },
+     {
+      "text": "Yes",
+      "left": 0.378,
+      "right": 0.404
+     },
+     {
+      "text": "Laserfiche provides a “Start” page with a list of forms you can initiate through its Laserfiche Forms Form Launcher feature.",
+      "left": 0.4727,
+      "right": 0.8507
+     }
+    ]
+   },
+   {
+    "top": 0.3032,
+    "bottom": 0.3727,
+    "cells": [
+     {
+      "text": "Does you provide a “submissions” page with a list of forms recently submitted by the user?",
+      "left": 0.106,
+      "right": 0.3033
+     },
+     {
+      "text": "Yes",
+      "left": 0.378,
+      "right": 0.404
+     },
+     {
+      "text": "Laserfiche provides a “Submissions” page with a list of recently submitted forms through the Laserfiche Forms My Submissions feature.",
+      "left": 0.4727,
+      "right": 0.8587
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+[project]
+name = "request-to-launch"
+version = "0.1.0"
+description = "Follows every requirement in a software deal from the customer's request to a passing launch test."
+requires-python = ">=3.12"
+dependencies = ["httpx>=0.28", "pillow>=11", "pypdfium2>=5"]
+
+[project.optional-dependencies]
+api = ["anthropic>=2"]
+dev = ["pytest>=8", "pytest-cov>=6", "ruff>=0.9"]
+
+[project.scripts]
+launch = "request_to_launch.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.9,<0.11"]
+build-backend = "uv_build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 125
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RET", "PTH"]
