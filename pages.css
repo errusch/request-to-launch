@@ -1,0 +1,97 @@
+/* The real pages: cut-outs that face each other across a fold, and the whole page. */
+
+.spread { display: grid; grid-template-columns: minmax(0, 1fr) var(--fold) minmax(0, 1fr); }
+.spread + .spread, .more .spread + .spread { margin-top: 1.25rem; }
+.spread.single { grid-template-columns: minmax(0, 1fr) var(--fold) minmax(0, 1fr); }
+.leaf { display: flex; flex-direction: column; gap: 0.75rem; min-width: 0; }
+.fold { position: relative; display: grid; place-items: center; }
+.fold::before { content: ""; position: absolute; inset: 0 auto 0 50%; width: 1px; background: var(--rule-strong); }
+.clash .fold::before { width: 2px; margin-left: -1px; background: var(--clash); }
+.fold span { position: relative; z-index: 1; padding: 0.35rem 0.25rem 0.5rem; background: var(--ground); color: var(--clash); font: 600 1.2rem/1 var(--narrow); }
+
+.sheet figcaption { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 0.2rem; color: var(--ink-2); }
+.sheet figcaption b { color: var(--ink); }
+.sheet figcaption small { margin-left: 0.6rem; font-size: var(--t-s); }
+.sheet figcaption .link { font-size: var(--t-s); flex: none; }
+.paper { background: white; box-shadow: 0 1px 2px oklch(25% 0.035 255 / 0.18), 0 10px 24px -14px oklch(25% 0.035 255 / 0.4); }
+.window { position: relative; }
+.cut { position: relative; overflow: hidden; background: white; cursor: zoom-in; }
+.cut img { position: absolute; height: auto; max-width: none; }
+.names { border-bottom: 4px double var(--rule-strong); box-sizing: content-box; } /* the rows in between are left out */
+.marks { position: absolute; inset: 0; mix-blend-mode: multiply; pointer-events: none; }
+.cut img:not(.here) ~ .marks { visibility: hidden; }
+.mark { position: absolute; background: linear-gradient(to top, oklch(45% 0.09 95) min(1.5px, 12%), var(--marker) 0); } /* the line gets thinner with the letters */
+.money { position: absolute; outline: 2px solid var(--ink); outline-offset: 1px; }
+.clash .money { outline-color: var(--clash); }
+.typed { display: none; border-top: 1px solid var(--rule); padding: 0.6rem 0.9rem 0.75rem; line-height: 1.55; overflow-wrap: anywhere; }
+.typed.shown { display: block; }
+.typed span { display: block; }
+.typed span + span { margin-top: 0.2rem; }
+.typed mark { background: var(--marker); color: var(--ink); box-decoration-break: clone; -webkit-box-decoration-break: clone; padding: 0.08em 0.1em; }
+.absent { min-height: 8rem; margin-top: 1.55rem; padding: 1.25rem 2.25rem; border: 1px dashed var(--field); display: flex; flex-direction: column; justify-content: center; gap: 0.4rem; }
+.absent p { max-width: 46ch; }
+.absent p:first-child { font: 600 var(--t-l)/1.3 var(--narrow); }
+
+/* A bracket goes around the rows in question. When pages clash it runs into the fold. */
+.brace { --hook: 7px; position: absolute; left: 100%; width: calc(var(--fold) / 2); color: var(--ink); pointer-events: none; }
+.brace::before { content: ""; position: absolute; inset: -1px auto -1px 3px; width: var(--hook); border: solid currentcolor; border-width: 2px 2px 2px 0; }
+.leaf:last-child:not(:first-child) .brace { left: auto; right: 100%; }
+.leaf:last-child:not(:first-child) .brace::before { inset: -1px 3px -1px auto; border-width: 2px 0 2px 2px; }
+.clash .brace { color: var(--clash); }
+.clash .brace::after { content: ""; position: absolute; top: calc(50% - 1px); left: calc(var(--hook) + 3px); right: 0; height: 2px; background: currentcolor; }
+.clash .leaf:last-child .brace::after { left: 0; right: calc(var(--hook) + 3px); }
+
+/* The pages come together, then the marker runs over the words, then the brackets close. */
+@keyframes from-left { from { transform: translateX(-2.5rem); opacity: 0; } }
+@keyframes from-right { from { transform: translateX(2.5rem); opacity: 0; } }
+@keyframes sweep { from { transform: scaleX(0); } }
+@keyframes show { from { opacity: 0; } }
+.arrive .leaf:first-child { animation: from-left var(--sweep) var(--ease) backwards; }
+.arrive .leaf:last-child { animation: from-right var(--sweep) var(--ease) backwards; }
+.cut .here ~ .marks .mark { transform-origin: left; animation: sweep var(--sweep) var(--ease) calc(160ms + var(--i) * 45ms) backwards; }
+.arrive .money, .arrive .brace, .arrive .fold span { animation: show 200ms linear 620ms backwards; }
+
+/* The whole page */
+.tall { width: min(62rem, 100vw); height: 97dvh; overflow: hidden; }
+.scroller { flex: 1; overflow: auto; background: var(--ground); }
+.sheet-whole { position: relative; min-width: 34rem; background: white; } /* the text of a page then fits a phone */
+.sheet-whole .mark { scroll-margin: 1.5rem; }
+.sheet-whole img { display: block; width: 100%; height: auto; }
+.scroller pre { margin: 0; padding: 1.25rem; white-space: pre-wrap; background: var(--sheet); font-family: var(--sans); }
+.scroller > p { padding: 1.25rem; }
+
+@media (max-width: 64rem) { .sheet figcaption small { display: block; margin: 0; } } /* next to the page number it would wrap */
+@media (max-width: 45rem) {
+  .spread, .spread.single { grid-template-columns: minmax(0, 1fr); }
+  .leaf { gap: 0.35rem; }
+  .fold { height: 0.9rem; }
+  .fold::before { inset: 50% 0 auto; width: auto; height: 1px; }
+  .clash .fold { height: 1.9rem; }
+  .clash .fold::before { width: auto; height: 2px; margin: 0; }
+  .fold span { padding: 0 0.75rem 0.15rem; font-size: 1.35rem; }
+  .sheet figcaption { margin-bottom: 0; }
+  .sheet figcaption .link { min-height: 1.6rem; }
+  .absent { margin-top: 0; min-height: 0; padding: 1.1rem; }
+  .brace, .leaf:last-child:not(:first-child) .brace { left: auto; right: 100%; width: 0.75rem; }
+  .brace::before, .leaf:last-child:not(:first-child) .brace::before { inset: 0 2px 0 auto; border-width: 2px 0 2px 2px; --hook: 6px; }
+  .clash .brace::after { display: none; }
+}
+
+/* A high-contrast theme takes most colors away. The documents keep theirs, so the marks never cover the words.
+   Lines that are drawn with a background take a color from the theme. */
+@media (forced-colors: active) {
+  .paper, .sheet-whole { forced-color-adjust: none; color: var(--ink); }
+  .paper { outline: 1px solid CanvasText; }
+  .fold::before, .clash .brace::after, .tick::before, .tick.made::before { forced-color-adjust: none; background: CanvasText; }
+  .brace { forced-color-adjust: none; color: CanvasText; }
+  .tick.waits::before { background: Canvas; border-color: CanvasText; }
+  .tick.here::before { background: CanvasText; }
+  .tick.clash:not(.here, .waits)::before, .clash .fold::before, .clash .brace::after { background: Highlight; }
+  .clash .brace { color: Highlight; }
+  .track, .track.loose { stroke: CanvasText; }
+  .trail .dot { fill: CanvasText; }
+  .trail .ring, .trail .open { fill: Canvas; stroke: CanvasText; }
+  .track.clash { stroke: Highlight; }
+  .trail .clash.dot { fill: Highlight; }
+  .stop { fill: CanvasText; }
+}

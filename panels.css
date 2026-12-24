@@ -1,0 +1,166 @@
+/* The windows over the page, the full list, and the forms. */
+
+dialog { border: 0; padding: 0; background: var(--sheet); color: var(--ink); max-width: 100vw; max-height: 100dvh; overscroll-behavior: contain; box-shadow: 0 24px 80px oklch(25% 0.035 255 / 0.35); }
+dialog[open] { display: flex; flex-direction: column; }
+html { scrollbar-gutter: stable; }
+html:has(dialog[open]) { overflow: hidden; } /* the page behind a window stays still */
+dialog::backdrop { background: oklch(25% 0.035 255 / 0.55); }
+dialog header { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; padding: 0.7rem 1.25rem; border-bottom: 1px solid var(--rule-strong); }
+dialog header h2 { flex: 1; font-size: var(--t-xl); line-height: 1.2; }
+.card { width: min(36rem, calc(100vw - 2rem)); max-height: calc(100dvh - 1rem); overflow-y: auto; }
+.card > header { position: sticky; top: 0; z-index: 1; background: var(--sheet); }
+.card > h3 { margin-top: 0.4rem; font-size: var(--t-l); }
+.card > .wrong { margin-bottom: 1.1rem; }
+.card > :not(header) { margin-inline: 1.25rem; }
+.card > p, .card > label { margin-top: 1rem; }
+.four, .keys { display: grid; gap: 0.9rem 1.25rem; margin-block: 1.1rem 1.25rem; }
+.four { grid-template-columns: 1fr 1fr; }
+.keys { grid-template-columns: max-content 1fr; gap: 0.45rem 1.25rem; }
+.keys kbd { font-weight: 600; }
+
+/* The list of every decision */
+.full { width: 100vw; height: 100dvh; overflow: hidden; }
+.full > header { padding-inline: var(--edge); gap: 0.5rem 1.5rem; }
+.find { display: flex; align-items: center; gap: 0.6rem; font-weight: 600; }
+.find input { width: 15rem; }
+.index { flex: 1; min-height: 0; display: grid; grid-template: minmax(0, 1fr) / minmax(0, 5fr) minmax(0, 7fr); }
+.index > div { position: relative; overflow-y: auto; padding: 1rem var(--edge) 2.5rem; }
+.index > div:first-child { padding-right: 1.5rem; }
+.index > div:last-of-type { padding-left: 1.5rem; }
+.group { margin-bottom: 1.75rem; }
+.group > header { flex-wrap: wrap; padding: 0 0 0.35rem; gap: 0.25rem 0.9rem; min-height: 2.6rem; }
+.group h3 { font-size: var(--t-l); }
+.group header .btn { margin-left: auto; min-height: 2.25rem; padding-block: 0.2rem; }
+.group li { border-bottom: 1px solid var(--rule); }
+/* The headings share the width and the padding of the drawings below them. */
+.dots-key { display: flex; justify-content: space-between; align-items: baseline; padding: 0.35rem 0.6rem 0; font-size: var(--t-s); }
+.dots-key .link { min-height: 1.5rem; }
+.dots-key p { margin-left: auto; display: grid; grid-template-columns: repeat(4, 1fr); width: 17rem; color: var(--ink-2); text-align: center; }
+.group .links li { border: 0; }
+.row { display: flex; align-items: center; gap: 1.25rem; width: 100%; padding: 0.5rem 0.6rem; border: 0; background: none; text-align: left; border-radius: 4px; }
+.row:hover { background: var(--picked); }
+.row:hover .name { text-decoration: underline; text-underline-offset: 0.18em; }
+.row[aria-current] { background: var(--ground); box-shadow: inset 0 0 0 2px var(--ink); }
+.row .words { flex: 1; min-width: 0; }
+.row .name { display: block; font-weight: 600; line-height: 1.3; }
+.row .under { display: block; color: var(--ink-2); font-size: var(--t-s); }
+.row .trail { width: 17rem; flex: none; }
+.row .trail .ring, .row .trail .open { fill: var(--sheet); }
+.index .copies { margin-bottom: 1.5rem; }
+.index summary { font: 500 var(--t-m)/1.4 var(--sans); }
+.index details { border-bottom: 1px solid var(--rule); }
+.index details[open] { padding-bottom: 0.75rem; }
+.nothing { position: absolute; padding: 2rem var(--edge); }
+
+/* Forms */
+.form > header { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; margin-bottom: 0.6rem; }
+.form h2 { font-size: var(--t-l); }
+.fields { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 0.8rem 1.75rem; }
+.fields > * { flex: 1 1 20rem; min-width: 0; }
+.column { display: grid; gap: 0.8rem; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+.field { display: block; }
+.field > label { display: block; }
+.field > span, .field > label > span, legend { display: block; font-weight: 600; margin-bottom: 0.2rem; padding: 0; }
+.field small { display: block; margin-top: 0.15rem; font-size: var(--t-s); color: var(--ink-2); }
+textarea, select, input:not([type="checkbox"]) { width: 100%; min-height: 2.6rem; padding: 0.45rem 0.65rem; border: 1px solid var(--field); border-radius: 6px; background: white; font-weight: 400; }
+textarea { display: block; resize: vertical; line-height: 1.4; }
+[aria-invalid] { border-color: var(--clash) !important; box-shadow: 0 0 0 1px var(--clash); }
+.check { display: flex; align-items: flex-start; gap: 0.55rem; }
+.check input { flex: none; width: 1.15rem; height: 1.15rem; margin: 0.12rem 0 0; accent-color: var(--ink); }
+.checks { border: 0; margin: 0; padding: 0; display: grid; gap: 0.4rem; }
+.wrong { color: var(--clash); font-weight: 600; margin-top: 0.3rem; }
+.wrong:empty { display: none; }
+.form .choices { justify-content: flex-start; margin: 0; }
+.foot { position: sticky; bottom: 0; z-index: 1; margin-top: 0.8rem; padding-block: 0.6rem; background: var(--sheet); border-top: 1px solid var(--rule); }
+.foot > .quiet { margin-bottom: 0.4rem; }
+.foot > .quiet:empty { display: none; }
+.dock.open { padding-bottom: 0; scroll-padding-block: 1rem 6rem; }
+
+/* What went wrong, or what has to be confirmed, next to the buttons */
+.news { flex: 1 0 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 1rem; padding: 0.45rem 0.8rem; background: var(--clash-soft); border-radius: 6px; }
+.news p { flex: 1 1 16rem; display: block; overflow: visible; }
+.news.trouble { color: var(--clash); font-weight: 600; }
+.news.done { background: var(--done-soft); }
+.ways-on { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.ways-on .btn { min-height: 2.25rem; padding-block: 0.2rem; color: var(--ink); }
+.dock > .news { order: -1; }
+.foot > .news { margin-bottom: 0.6rem; }
+dialog > .news { flex: none; margin: 0.6rem var(--edge) 0; }
+.dock:has(> .news) { flex-wrap: wrap; }
+
+.what .btn, .group header .btn { white-space: normal; text-align: left; }
+
+/* The note beside the choices */
+.note:focus { outline: none; }
+.note:focus-visible { outline: 3px solid var(--link); outline-offset: 4px; }
+.note { max-height: 34vh; overflow-y: auto; }
+.said { white-space: pre-line; overflow-wrap: anywhere; }
+.send { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 1rem; }
+.send .btn { min-height: 2.25rem; padding-block: 0.2rem; }
+.first { justify-self: stretch; width: 100%; padding: 0.8rem 1rem; border: 2px solid var(--ink); background: var(--sheet); }
+.first ul:last-child { margin-bottom: 0; }
+.what .first { margin-top: 0; }
+.what .first h2 { margin-bottom: 0.2rem; }
+.first .btn { margin-top: 0.6rem; }
+
+@media (max-width: 70rem) {
+  .index { display: block; position: relative; overflow-y: auto; }
+  .index > div:is(:first-child, :last-of-type) { overflow: visible; padding: 1rem var(--edge) 0; }
+  .full > header h2 { order: -2; flex-basis: calc(100% - 8rem); }
+  .full > header > .btn { order: -1; margin-left: auto; }
+  .find { flex: 1 1 14rem; }
+  .find input { width: 100%; }
+}
+@media (max-width: 45rem) {
+  textarea, select, input:not([type="checkbox"]) { font-size: 1rem; }
+  dialog header { padding-inline: 1rem; }
+  .full > header { gap: 0.35rem 1rem; }
+  .find { flex-basis: 100%; }
+  .check, .full > header .link { min-height: 2.25rem; align-items: center; }
+  .check input { margin: 0; }
+  .row { flex-direction: column; align-items: stretch; gap: 0.35rem; padding-block: 0.65rem; }
+  .row .trail { width: min(100%, 20rem); }
+  .dots-key { flex-direction: column; gap: 0.2rem; }
+  .dots-key p { margin-left: 0; width: min(100%, 20rem); }
+  .four, .pair { grid-template-columns: 1fr; }
+  .tall header h2 { flex-basis: 100%; }
+}
+/* On phones the words of a message get a row of their own, above its buttons. */
+@media (max-width: 45rem) {
+  .slot.receipt { flex-wrap: wrap; padding-block: 0.4rem; }
+  .slot.receipt p { flex: 1 0 100%; display: block; }
+  .news p { flex-basis: 100%; }
+  .dock > .news { order: 1; }
+}
+
+/* A finger gets the same room on every touch screen. The buttons look the same, the place that takes the tap is larger. */
+@media (pointer: coarse) {
+  .link, .links a, .check, summary { position: relative; }
+  .link::after, .links a::after { content: ""; position: absolute; inset: -0.75rem 0; }
+  .dots { gap: 0.35rem; }
+  .dots .dot { min-width: 2.5rem; height: 2.5rem; }
+  .check { min-height: 2.75rem; align-items: center; }
+  .check input { width: 1.5rem; height: 1.5rem; margin: 0; }
+  .slot .btn, .bar .btn, .group header .btn, .ways-on .btn, .send .btn, .links .ask + .btn { min-height: 2.75rem; }
+}
+
+/* A low window, such as a phone on its side or 400 percent zoom: one row for the head, the rest is for the words. */
+@media (max-height: 34rem) {
+  .dock.open { max-height: none; overflow: visible; }
+  .note { max-height: none; }
+}
+@media (max-height: 30rem) {
+  .dock { scroll-margin-block: 0; }
+  dialog:is(.full, .card, .tall) > header { position: sticky; top: 0; z-index: 2; flex: none; flex-wrap: nowrap; overflow-x: auto; padding: 0.3rem 0.75rem; background: var(--sheet); }
+  dialog:is(.full, .card, .tall) > header > :is(h2, .btn, .find) { order: 0; }
+  dialog:is(.full, .card, .tall) > header h2 { flex: 1 0 auto; font-size: var(--t-l); white-space: nowrap; }
+  dialog:is(.full, .card, .tall) > header > * { flex: none; }
+  dialog:is(.full, .card, .tall) > header > .btn { min-height: 2.5rem; padding-block: 0.2rem; }
+  dialog:is(.full, .card, .tall) > header > .btn:last-of-type { position: sticky; right: 0; box-shadow: -0.6rem 0 0.5rem var(--sheet); }
+  .find input { width: 9rem; }
+  .full { overflow-y: auto; }
+  .index { display: block; flex: none; overflow: visible; }
+  .index > div:is(:first-child, :last-of-type) { overflow: visible; }
+  .tall { height: 100dvh; }
+}

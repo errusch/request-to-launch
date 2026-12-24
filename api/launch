@@ -1,0 +1,3860 @@
+{
+ "title": "Laserfiche document management system",
+ "customer": "Cooper City, Florida",
+ "label": "dry run on paper",
+ "states": {
+  "on_plan": "On plan",
+  "at_risk": "At risk",
+  "late": "Late",
+  "live": "Live",
+  "closed": "Closed"
+ },
+ "stages": [
+  {
+   "id": "work_start",
+   "name": "Getting ready to start"
+  },
+  {
+   "id": "testing",
+   "name": "Building the system"
+  },
+  {
+   "id": "go_live",
+   "name": "Getting ready to go live"
+  }
+ ],
+ "steps": [
+  {
+   "id": "kickoff",
+   "name": "Kickoff",
+   "planned": "2025-09-08"
+  },
+  {
+   "id": "work_start",
+   "name": "Work starts",
+   "planned": "2025-10-06"
+  },
+  {
+   "id": "testing",
+   "name": "Final test",
+   "planned": "2026-01-12"
+  },
+  {
+   "id": "go_live",
+   "name": "Go-live",
+   "planned": "2026-02-02"
+  },
+  {
+   "id": "closed",
+   "name": "Closed",
+   "planned": "2026-03-06"
+  }
+ ],
+ "rows": [
+  {
+   "id": "R09",
+   "text": "Decide whether the work needs more insurance or higher limits",
+   "stage": "work_start",
+   "owner": "Risk Manager",
+   "start": "2025-09-08",
+   "due": "2025-09-10",
+   "began": "2025-09-08",
+   "passed": "2025-09-23",
+   "failed": []
+  },
+  {
+   "id": "R03",
+   "text": "Confirm in writing whether the vendor must supply any bond",
+   "stage": "work_start",
+   "owner": "City project manager",
+   "start": "2025-09-08",
+   "due": "2025-09-12",
+   "began": "2025-09-08",
+   "passed": "2025-09-09",
+   "failed": []
+  },
+  {
+   "id": "R04",
+   "text": "Settle whether the anti-lobbying certification applies, and file it if so",
+   "stage": "work_start",
+   "owner": "Vendor project manager",
+   "start": "2025-09-08",
+   "due": "2025-09-12",
+   "began": "2025-09-08",
+   "passed": "2025-09-09",
+   "failed": []
+  },
+  {
+   "id": "R05",
+   "text": "Settle whether the vendor must help with state or federal reimbursement forms",
+   "stage": "work_start",
+   "owner": "Vendor project manager",
+   "start": "2025-09-08",
+   "due": "2025-09-12",
+   "began": "2025-09-08",
+   "passed": "2025-09-09",
+   "failed": []
+  },
+  {
+   "id": "R13",
+   "text": "Settle whether Year 2 and Year 3 support costs extra",
+   "stage": "work_start",
+   "owner": "Vendor project manager",
+   "start": "2025-09-08",
+   "due": "2025-09-12",
+   "began": "2025-09-08",
+   "passed": "2025-09-12",
+   "failed": []
+  },
+  {
+   "id": "R14",
+   "text": "Settle whether the vendor must repay reimbursement money the customer is denied",
+   "stage": "work_start",
+   "owner": "Vendor project manager",
+   "start": "2025-09-08",
+   "due": "2025-09-12",
+   "began": "2025-09-08",
+   "passed": "2025-09-09",
+   "failed": []
+  },
+  {
+   "id": "R38",
+   "text": "Settle whether the vendor must report restricted telecom equipment",
+   "stage": "work_start",
+   "owner": "Vendor project manager",
+   "start": "2025-09-08",
+   "due": "2025-09-12",
+   "began": "2025-09-08",
+   "passed": "2025-09-09",
+   "failed": []
+  },
+  {
+   "id": "R39",
+   "text": "Settle whether telecom equipment reports need a follow-up on actions taken",
+   "stage": "work_start",
+   "owner": "Vendor project manager",
+   "start": "2025-09-08",
+   "due": "2025-09-12",
+   "began": "2025-09-08",
+   "passed": "2025-09-09",
+   "failed": []
+  },
+  {
+   "id": "R01",
+   "text": "Fill in the contract's missing dates and names and assemble the full file",
+   "stage": "work_start",
+   "owner": "City project manager",
+   "start": "2025-09-08",
+   "due": "2025-09-17",
+   "began": "2025-09-08",
+   "passed": "2025-09-17",
+   "failed": []
+  },
+  {
+   "id": "R02",
+   "text": "Correct the request number in the clause that ranks the contract documents",
+   "stage": "work_start",
+   "owner": "City Attorney's office",
+   "start": "2025-09-08",
+   "due": "2025-09-17",
+   "began": "2025-09-10",
+   "passed": "2025-09-16",
+   "failed": []
+  },
+  {
+   "id": "R06",
+   "text": "File the vendor's company forms, registrations and permits",
+   "stage": "work_start",
+   "owner": "Vendor project manager",
+   "start": "2025-09-08",
+   "due": "2025-09-19",
+   "began": "2025-09-08",
+   "passed": "2025-09-18",
+   "failed": []
+  },
+  {
+   "id": "R15",
+   "text": "Agree on one corrected price schedule for all three years",
+   "stage": "work_start",
+   "owner": "Vendor project manager",
+   "start": "2025-09-15",
+   "due": "2025-09-19",
+   "began": "2025-09-15",
+   "passed": "2025-09-19",
+   "failed": []
+  },
+  {
+   "id": "R07",
+   "text": "Return the vendor-signed agreement with the other required documents",
+   "stage": "work_start",
+   "owner": "Vendor vice president",
+   "start": "2025-09-22",
+   "due": "2025-09-24",
+   "began": "2025-09-22",
+   "passed": "2025-09-24",
+   "failed": []
+  },
+  {
+   "id": "R10",
+   "text": "Get the vendor's insurance filed and approved by the Risk Manager",
+   "stage": "work_start",
+   "owner": "Vendor project manager",
+   "start": "2025-09-11",
+   "due": "2025-09-25",
+   "began": "2025-09-23",
+   "passed": "2025-10-03",
+   "failed": []
+  },
+  {
+   "id": "R11",
+   "text": "Get every subcontractor and any disposal site approved before use",
+   "stage": "work_start",
+   "owner": "Vendor project manager",
+   "start": "2025-09-11",
+   "due": "2025-09-25",
+   "began": "2025-09-23",
+   "passed": "2025-09-26",
+   "failed": []
+  },
+  {
+   "id": "R19",
+   "text": "Name the vendor's project staff and show they are cleared to work",
+   "stage": "work_start",
+   "owner": "Vendor project manager",
+   "start": "2025-09-18",
+   "due": "2025-09-26",
+   "began": "2025-09-18",
+   "passed": "2025-09-25",
+   "failed": []
+  },
+  {
+   "id": "R16",
+   "text": "Decide which value-added products and larger portals to buy",
+   "stage": "work_start",
+   "owner": "City project manager",
+   "start": "2025-09-22",
+   "due": "2025-09-26",
+   "began": "2025-09-22",
+   "passed": "2025-09-26",
+   "failed": []
+  },
+  {
+   "id": "R08",
+   "text": "Get the agreement approved, signed for the customer and exchanged",
+   "stage": "work_start",
+   "owner": "City Clerk",
+   "start": "2025-09-24",
+   "due": "2025-09-30",
+   "began": "2025-09-24",
+   "passed": "2025-09-30",
+   "failed": []
+  },
+  {
+   "id": "R12",
+   "text": "Issue the notice to proceed and agree on the missing start deadline",
+   "stage": "work_start",
+   "owner": "City project manager",
+   "start": "2025-10-01",
+   "due": "2025-10-06",
+   "began": "2025-10-07",
+   "passed": "2025-10-14",
+   "failed": []
+  },
+  {
+   "id": "R20",
+   "text": "Get the project plan, schedule and risk assessment approved",
+   "stage": "work_start",
+   "owner": "Vendor project manager",
+   "start": "2025-10-06",
+   "due": "2025-10-17",
+   "began": "2025-10-14",
+   "passed": "2025-10-24",
+   "failed": []
+  },
+  {
+   "id": "R21",
+   "text": "Assess current records and systems and present the findings",
+   "stage": "testing",
+   "owner": "Vendor business analyst",
+   "start": "2025-10-20",
+   "due": "2025-11-07",
+   "began": "2025-10-27",
+   "passed": "2025-11-14",
+   "failed": []
+  },
+  {
+   "id": "R22",
+   "text": "Deliver recommendations on retention, cost, legal risk and change",
+   "stage": "testing",
+   "owner": "Vendor business analyst",
+   "start": "2025-11-10",
+   "due": "2025-11-14",
+   "began": "2025-11-14",
+   "passed": "2025-11-20",
+   "failed": []
+  },
+  {
+   "id": "R23",
+   "text": "Deliver the requirements analysis, solution design and test plan",
+   "stage": "testing",
+   "owner": "Vendor business analyst",
+   "start": "2025-11-10",
+   "due": "2025-11-21",
+   "began": "2025-11-05",
+   "passed": "2025-11-21",
+   "failed": []
+  },
+  {
+   "id": "R24",
+   "text": "Set up the hosted system and open it on all devices",
+   "stage": "testing",
+   "owner": "Technical engineer",
+   "start": "2025-11-24",
+   "due": "2025-11-26",
+   "began": "2025-11-24",
+   "passed": "2025-11-26",
+   "failed": [
+    "2025-11-25"
+   ]
+  },
+  {
+   "id": "R25",
+   "text": "Set up folders, templates, versions and everyday document tools",
+   "stage": "testing",
+   "owner": "Technical engineer",
+   "start": "2025-12-01",
+   "due": "2025-12-03",
+   "began": "2025-12-01",
+   "passed": "2025-12-03",
+   "failed": [
+    "2025-12-02"
+   ]
+  },
+  {
+   "id": "R27",
+   "text": "Set up search by document details, text and spoken words",
+   "stage": "testing",
+   "owner": "Technical engineer",
+   "start": "2025-12-03",
+   "due": "2025-12-05",
+   "began": "2025-12-03",
+   "passed": "2025-12-05",
+   "failed": [
+    "2025-12-04"
+   ]
+  },
+  {
+   "id": "R40",
+   "text": "Set up user licenses, sign-in rules and permissions",
+   "stage": "testing",
+   "owner": "Technical engineer",
+   "start": "2025-12-04",
+   "due": "2025-12-09",
+   "began": "2025-12-04",
+   "passed": "2025-12-09",
+   "failed": [
+    "2025-12-05"
+   ]
+  },
+  {
+   "id": "R26",
+   "text": "Confirm whether common searches can run from a search toolbar",
+   "stage": "testing",
+   "owner": "Technical engineer",
+   "start": "2025-12-08",
+   "due": "2025-12-09",
+   "began": "2025-12-08",
+   "passed": "2025-12-08",
+   "failed": []
+  },
+  {
+   "id": "R36",
+   "text": "Show files can be imported, stored and taken out again",
+   "stage": "testing",
+   "owner": "Technical engineer",
+   "start": "2025-12-08",
+   "due": "2025-12-10",
+   "began": "2025-12-08",
+   "passed": "2025-12-10",
+   "failed": [
+    "2025-12-09"
+   ]
+  },
+  {
+   "id": "R28",
+   "text": "Set up scanning and automatic capture of paper and files",
+   "stage": "testing",
+   "owner": "Technical engineer",
+   "start": "2025-12-08",
+   "due": "2025-12-11",
+   "began": "2025-12-08",
+   "passed": "2025-12-11",
+   "failed": [
+    "2025-12-09"
+   ]
+  },
+  {
+   "id": "R17",
+   "text": "Set up monthly invoices that Accounts Payable can check and pay",
+   "stage": "go_live",
+   "owner": "Vendor project manager",
+   "start": "2025-11-03",
+   "due": "2025-12-12",
+   "began": "2025-11-03",
+   "passed": "2025-12-10",
+   "failed": []
+  },
+  {
+   "id": "R31",
+   "text": "Connect Microsoft Office, e-signature and other business systems",
+   "stage": "testing",
+   "owner": "Technical engineer",
+   "start": "2025-12-08",
+   "due": "2025-12-12",
+   "began": "2025-12-08",
+   "passed": "2025-12-12",
+   "failed": [
+    "2025-12-11"
+   ]
+  },
+  {
+   "id": "R32",
+   "text": "Set up records management with retention, holds and destruction",
+   "stage": "testing",
+   "owner": "Technical engineer",
+   "start": "2025-12-10",
+   "due": "2025-12-16",
+   "began": "2025-12-10",
+   "passed": "2025-12-19",
+   "failed": [
+    "2025-12-12"
+   ]
+  },
+  {
+   "id": "R41",
+   "text": "Turn on the Advanced Audit Trail and activity reports",
+   "stage": "testing",
+   "owner": "Technical engineer",
+   "start": "2025-12-11",
+   "due": "2025-12-16",
+   "began": "2025-12-11",
+   "passed": "2025-12-15",
+   "failed": [
+    "2025-12-12"
+   ]
+  },
+  {
+   "id": "R30",
+   "text": "Set up the electronic forms designer and form routing",
+   "stage": "testing",
+   "owner": "Technical engineer",
+   "start": "2025-12-11",
+   "due": "2025-12-17",
+   "began": "2025-12-11",
+   "passed": "2025-12-17",
+   "failed": [
+    "2025-12-15"
+   ]
+  },
+  {
+   "id": "R42",
+   "text": "Show that stored, shared and printed documents are protected",
+   "stage": "testing",
+   "owner": "Technical engineer",
+   "start": "2025-12-12",
+   "due": "2025-12-18",
+   "began": "2025-12-12",
+   "passed": "2025-12-18",
+   "failed": [
+    "2025-12-15"
+   ]
+  },
+  {
+   "id": "R45",
+   "text": "Put the support, update and warranty terms in writing",
+   "stage": "go_live",
+   "owner": "Vendor project manager",
+   "start": "2025-12-01",
+   "due": "2025-12-19",
+   "began": "2025-12-01",
+   "passed": "2025-12-19",
+   "failed": []
+  },
+  {
+   "id": "R29",
+   "text": "Build the agreed workflows and set up the workflow designer",
+   "stage": "testing",
+   "owner": "Technical engineer",
+   "start": "2025-12-11",
+   "due": "2025-12-23",
+   "began": "2025-12-11",
+   "passed": "2025-12-23",
+   "failed": [
+    "2025-12-18",
+    "2025-12-22"
+   ]
+  },
+  {
+   "id": "R33",
+   "text": "Set up the read-only public portal",
+   "stage": "testing",
+   "owner": "Technical engineer",
+   "start": "2025-12-17",
+   "due": "2025-12-23",
+   "began": "2025-12-17",
+   "passed": "2025-12-23",
+   "failed": [
+    "2025-12-19"
+   ]
+  },
+  {
+   "id": "R35",
+   "text": "Move existing records into the new system",
+   "stage": "testing",
+   "owner": "Technical engineer",
+   "start": "2025-12-10",
+   "due": "2026-01-09",
+   "began": "2025-12-10",
+   "passed": "2026-01-20",
+   "failed": [
+    "2026-01-08"
+   ]
+  },
+  {
+   "id": "R37",
+   "text": "Deliver written guidelines for keeping, converting and destroying records",
+   "stage": "go_live",
+   "owner": "Vendor business analyst",
+   "start": "2026-01-05",
+   "due": "2026-01-14",
+   "began": "2026-01-05",
+   "passed": "2026-01-14",
+   "failed": []
+  },
+  {
+   "id": "R43",
+   "text": "Deliver the training plans, guides and learning modules",
+   "stage": "go_live",
+   "owner": "Trainer",
+   "start": "2026-01-05",
+   "due": "2026-01-14",
+   "began": "2026-01-05",
+   "passed": "2026-01-15",
+   "failed": []
+  },
+  {
+   "id": "R18",
+   "text": "Decide which extra classes, services and storage to buy",
+   "stage": "go_live",
+   "owner": "City project manager",
+   "start": "2026-01-05",
+   "due": "2026-01-16",
+   "began": "2026-01-05",
+   "passed": "2026-01-16",
+   "failed": []
+  },
+  {
+   "id": "R44",
+   "text": "Train administrators, end users and the customer's own trainers",
+   "stage": "go_live",
+   "owner": "Trainer",
+   "start": "2026-01-15",
+   "due": "2026-01-23",
+   "began": "2026-01-22",
+   "passed": "2026-02-04",
+   "failed": []
+  },
+  {
+   "id": "R34",
+   "text": "Complete the final test and put the city-wide system in service",
+   "stage": "go_live",
+   "owner": "City project manager",
+   "start": "2026-01-12",
+   "due": "2026-02-04",
+   "began": "2026-01-21",
+   "passed": "2026-02-12",
+   "failed": [
+    "2026-01-28"
+   ]
+  }
+ ],
+ "defects": {
+  "D01": {
+   "seen": "An install on a scanning computer stopped and waited for a server address.",
+   "found": "2025-11-25"
+  },
+  "D02": {
+   "seen": "The template for permits accepted a permit number that was one digit short.",
+   "found": "2025-12-02"
+  },
+  "D03": {
+   "seen": "A search for words in a scanned letter didn't find the letter.",
+   "found": "2025-12-04"
+  },
+  "D04": {
+   "seen": "A user who did nothing for 15 minutes was still signed in.",
+   "found": "2025-12-05"
+  },
+  "D05": {
+   "seen": "A read-only user could see a pay field of Human Resources.",
+   "found": "2025-12-05"
+  },
+  "D06": {
+   "seen": "Sticky notes were gone after a folder was exported and imported again.",
+   "found": "2025-12-09"
+  },
+  "D07": {
+   "seen": "Blank back pages stayed in the scan.",
+   "found": "2025-12-09"
+  },
+  "D08": {
+   "seen": "Emails from Outlook arrived without their sender and date.",
+   "found": "2025-12-11"
+  },
+  "D09": {
+   "seen": "A user could export a document without giving a reason.",
+   "found": "2025-12-12"
+  },
+  "D10": {
+   "seen": "A policy that had been replaced kept its old closing date.",
+   "found": "2025-12-12"
+  },
+  "D11": {
+   "seen": "A form that was sent back for a correction reached nobody.",
+   "found": "2025-12-15"
+  },
+  "D12": {
+   "seen": "A social security number at the edge of a page stayed readable.",
+   "found": "2025-12-15"
+  },
+  "D13": {
+   "seen": "A task that was past its time stayed with the same person.",
+   "found": "2025-12-18"
+  },
+  "D14": {
+   "seen": "A hidden folder still came up in the search of the public portal.",
+   "found": "2025-12-19"
+  },
+  "D15": {
+   "seen": "5,941 of 403,030 files were missing, and 11 of 400 sampled records had a wrong type or date. The limit is 4.",
+   "found": "2026-01-08"
+  },
+  "D16": {
+   "seen": "Human Resources couldn't find its forms by employee number.",
+   "found": "2026-01-28"
+  },
+  "D17": {
+   "seen": "The test users gave the screens 68 of 100 points. The agreed score is 75.",
+   "found": "2026-01-28"
+  }
+ },
+ "titles": {
+  "P01": "Support is marked included but charged in Years 2 and 3",
+  "P02": "Options of $11,620.00 are outside the total but in the budget",
+  "P03": "The final signed agreement with its dates is needed",
+  "P04": "Year 1 of the licenses has no start date",
+  "P05": "Required insurance list differs between the contract and the request",
+  "P06": "No go-live date, finish date or milestones are given",
+  "P07": "No sign-off person, review time or acceptance criteria for the system",
+  "P08": "Three service lines show 40 but no unit",
+  "P09": "Custom workflows, forms and integrations have no list",
+  "P10": "Data migration has no source list, record count or acceptance criteria",
+  "P11": "Sixteen licenses, but no list of departments or users",
+  "P12": "Four paid training sessions have no length or split",
+  "P13": "Customer tasks before launch are not assigned or dated",
+  "P14": "Cloud system, but some answers describe customer-run software",
+  "P31": "Unclear whether federal grant rules apply to this agreement",
+  "P15": "Assessment work is in the price, but no line shows its share",
+  "P16": "Warranty period is missing, yet later claims depend on it",
+  "P17": "Support and uptime promises have no numbers",
+  "P18": "Public Portal \"Up to 1,000\" does not say 1,000 of what",
+  "P19": "Public forms are answered Yes but also sold separately",
+  "P20": "The $1,220.00 option looks mislabeled in the contract",
+  "P21": "Option and storage prices do not say one-time or yearly",
+  "P22": "Yearly licenses have no invoice date or refund rule",
+  "P23": "DocuWare has no shutdown date, and its support has ended",
+  "P24": "The two-year renewal has no price",
+  "P25": "No duty to report a data breach is stated",
+  "P26": "Contract has broken links and names the wrong request number",
+  "P27": "Laserfiche is not a party to the agreement",
+  "P28": "Go-live help and later training have no amount or price",
+  "P29": "Paper scanning has no price, page count or date",
+  "P30": "SharePoint extras and the search toolbar are unclear",
+  "P32": "Proposal form mentions bonds the request says are not required",
+  "P33": "Request gives two different times for signing the agreement"
+ },
+ "weeks": [
+  {
+   "ends": "2025-09-05",
+   "state": "on_plan",
+   "headline": "Nine of the 33 open points are settled before the kickoff on Monday.",
+   "detail": "The vendor confirmed that 40 on the price page means 40 hours. The support charges of Years 2 and 3 buy 40 hours a year for new forms and workflows. No federal grant money is used, which settles five requirements at once.",
+   "calls": null,
+   "needs": [
+    {
+     "who": "Risk Manager",
+     "by": "2025-09-08",
+     "text": "Decide which insurance list counts, the one in the request or the one in the contract (P05)."
+    }
+   ],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-06",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "waiting",
+    "R02": "waiting",
+    "R03": "waiting",
+    "R04": "waiting",
+    "R05": "waiting",
+    "R06": "waiting",
+    "R07": "waiting",
+    "R08": "waiting",
+    "R09": "waiting",
+    "R10": "waiting",
+    "R11": "waiting",
+    "R12": "waiting",
+    "R13": "waiting",
+    "R14": "waiting",
+    "R15": "waiting",
+    "R16": "waiting",
+    "R17": "waiting",
+    "R18": "waiting",
+    "R19": "waiting",
+    "R20": "waiting",
+    "R21": "waiting",
+    "R22": "waiting",
+    "R23": "waiting",
+    "R24": "waiting",
+    "R25": "waiting",
+    "R26": "waiting",
+    "R27": "waiting",
+    "R28": "waiting",
+    "R29": "waiting",
+    "R30": "waiting",
+    "R31": "waiting",
+    "R32": "waiting",
+    "R33": "waiting",
+    "R34": "waiting",
+    "R35": "waiting",
+    "R36": "waiting",
+    "R37": "waiting",
+    "R38": "waiting",
+    "R39": "waiting",
+    "R40": "waiting",
+    "R41": "waiting",
+    "R42": "waiting",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "waiting"
+   },
+   "moved": {},
+   "passed": 0,
+   "planned": 0,
+   "new": {
+    "passed": [],
+    "fixed": [],
+    "answered": [
+     "P01",
+     "P04",
+     "P08",
+     "P18",
+     "P19",
+     "P20",
+     "P21",
+     "P31",
+     "P32"
+    ]
+   },
+   "next": [
+    {
+     "id": "R09",
+     "due": "2025-09-10"
+    },
+    {
+     "id": "R03",
+     "due": "2025-09-12"
+    },
+    {
+     "id": "R04",
+     "due": "2025-09-12"
+    },
+    {
+     "id": "R05",
+     "due": "2025-09-12"
+    },
+    {
+     "id": "R13",
+     "due": "2025-09-12"
+    },
+    {
+     "id": "R14",
+     "due": "2025-09-12"
+    },
+    {
+     "id": "R38",
+     "due": "2025-09-12"
+    },
+    {
+     "id": "R39",
+     "due": "2025-09-12"
+    },
+    {
+     "id": "R01",
+     "due": "2025-09-17"
+    },
+    {
+     "id": "R02",
+     "due": "2025-09-17"
+    },
+    {
+     "id": "R06",
+     "due": "2025-09-19"
+    },
+    {
+     "id": "R15",
+     "due": "2025-09-19"
+    }
+   ],
+   "questions": [
+    {
+     "id": "P02",
+     "title": "Options of $11,620.00 are outside the total but in the budget",
+     "who": "City Manager",
+     "due": "2025-09-08"
+    },
+    {
+     "id": "P03",
+     "title": "The final signed agreement with its dates is needed",
+     "who": "City project manager",
+     "due": "2025-09-08"
+    },
+    {
+     "id": "P05",
+     "title": "Required insurance list differs between the contract and the request",
+     "who": "Risk Manager",
+     "due": "2025-09-08"
+    },
+    {
+     "id": "P09",
+     "title": "Custom workflows, forms and integrations have no list",
+     "who": "City project manager",
+     "due": "2025-09-08"
+    },
+    {
+     "id": "P06",
+     "title": "No go-live date, finish date or milestones are given",
+     "who": "Vendor project manager",
+     "due": "2025-09-17"
+    },
+    {
+     "id": "P13",
+     "title": "Customer tasks before launch are not assigned or dated",
+     "who": "City project manager",
+     "due": "2025-09-22"
+    },
+    {
+     "id": "P11",
+     "title": "Sixteen licenses, but no list of departments or users",
+     "who": "City project manager",
+     "due": "2025-10-03"
+    },
+    {
+     "id": "P07",
+     "title": "No sign-off person, review time or acceptance criteria for the system",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P10",
+     "title": "Data migration has no source list, record count or acceptance criteria",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P14",
+     "title": "Cloud system, but some answers describe customer-run software",
+     "who": "Vendor project manager",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P12",
+     "title": "Four paid training sessions have no length or split",
+     "who": "Vendor project manager",
+     "due": "2025-12-18"
+    }
+   ],
+   "defects": [],
+   "invoiced": "$0.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-09-12",
+   "state": "at_risk",
+   "headline": "Which insurance list counts is still open, and the start of work depends on it.",
+   "detail": "Both sides met on Monday and went through the open questions. Until the contract is signed they work only on the plan and these questions, and the vendor bills nothing for it. The vendor gave a date for each step. Its insurance certificates have to be in ten days before work starts on October 6, and it can't order them without the list.",
+   "calls": null,
+   "needs": [
+    {
+     "who": "Risk Manager",
+     "by": "2025-09-15",
+     "text": "Decide which insurance list counts (P05)."
+    }
+   ],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-06",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "working",
+    "R02": "working",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "working",
+    "R07": "waiting",
+    "R08": "waiting",
+    "R09": "working",
+    "R10": "waiting",
+    "R11": "waiting",
+    "R12": "waiting",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "waiting",
+    "R16": "waiting",
+    "R17": "waiting",
+    "R18": "waiting",
+    "R19": "waiting",
+    "R20": "waiting",
+    "R21": "waiting",
+    "R22": "waiting",
+    "R23": "waiting",
+    "R24": "waiting",
+    "R25": "waiting",
+    "R26": "waiting",
+    "R27": "waiting",
+    "R28": "waiting",
+    "R29": "waiting",
+    "R30": "waiting",
+    "R31": "waiting",
+    "R32": "waiting",
+    "R33": "waiting",
+    "R34": "waiting",
+    "R35": "waiting",
+    "R36": "waiting",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "waiting",
+    "R41": "waiting",
+    "R42": "waiting",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "waiting"
+   },
+   "moved": {},
+   "passed": 7,
+   "planned": 8,
+   "new": {
+    "passed": [
+     "R03",
+     "R04",
+     "R05",
+     "R13",
+     "R14",
+     "R38",
+     "R39"
+    ],
+    "fixed": [],
+    "answered": [
+     "P02",
+     "P03",
+     "P06",
+     "P09",
+     "P15",
+     "P16",
+     "P22",
+     "P24",
+     "P26",
+     "P27",
+     "P33"
+    ]
+   },
+   "next": [
+    {
+     "id": "R09",
+     "due": "2025-09-10"
+    },
+    {
+     "id": "R01",
+     "due": "2025-09-17"
+    },
+    {
+     "id": "R02",
+     "due": "2025-09-17"
+    },
+    {
+     "id": "R06",
+     "due": "2025-09-19"
+    },
+    {
+     "id": "R15",
+     "due": "2025-09-19"
+    },
+    {
+     "id": "R07",
+     "due": "2025-09-24"
+    },
+    {
+     "id": "R10",
+     "due": "2025-09-25"
+    },
+    {
+     "id": "R11",
+     "due": "2025-09-25"
+    },
+    {
+     "id": "R16",
+     "due": "2025-09-26"
+    },
+    {
+     "id": "R19",
+     "due": "2025-09-26"
+    }
+   ],
+   "questions": [
+    {
+     "id": "P05",
+     "title": "Required insurance list differs between the contract and the request",
+     "who": "Risk Manager",
+     "due": "2025-09-08"
+    },
+    {
+     "id": "P13",
+     "title": "Customer tasks before launch are not assigned or dated",
+     "who": "City project manager",
+     "due": "2025-09-22"
+    },
+    {
+     "id": "P11",
+     "title": "Sixteen licenses, but no list of departments or users",
+     "who": "City project manager",
+     "due": "2025-10-03"
+    },
+    {
+     "id": "P07",
+     "title": "No sign-off person, review time or acceptance criteria for the system",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P10",
+     "title": "Data migration has no source list, record count or acceptance criteria",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P14",
+     "title": "Cloud system, but some answers describe customer-run software",
+     "who": "Vendor project manager",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P12",
+     "title": "Four paid training sessions have no length or split",
+     "who": "Vendor project manager",
+     "due": "2025-12-18"
+    }
+   ],
+   "defects": [],
+   "invoiced": "$0.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-09-19",
+   "state": "at_risk",
+   "headline": "The contract papers are corrected. The insurance list is still open.",
+   "detail": "The agreement names the right request now, and the price pages say what each line means. The vendor needs about two weeks for its certificates. With a list on Monday, work can start on October 14 at the earliest.",
+   "calls": null,
+   "needs": [
+    {
+     "who": "Risk Manager",
+     "by": "2025-09-22",
+     "text": "Decide which insurance list counts (P05). Every day moves the start of work."
+    }
+   ],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-06",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "waiting",
+    "R08": "waiting",
+    "R09": "working",
+    "R10": "waiting",
+    "R11": "waiting",
+    "R12": "waiting",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "waiting",
+    "R17": "waiting",
+    "R18": "waiting",
+    "R19": "working",
+    "R20": "waiting",
+    "R21": "waiting",
+    "R22": "waiting",
+    "R23": "waiting",
+    "R24": "waiting",
+    "R25": "waiting",
+    "R26": "waiting",
+    "R27": "waiting",
+    "R28": "waiting",
+    "R29": "waiting",
+    "R30": "waiting",
+    "R31": "waiting",
+    "R32": "waiting",
+    "R33": "waiting",
+    "R34": "waiting",
+    "R35": "waiting",
+    "R36": "waiting",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "waiting",
+    "R41": "waiting",
+    "R42": "waiting",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "waiting"
+   },
+   "moved": {},
+   "passed": 11,
+   "planned": 12,
+   "new": {
+    "passed": [
+     "R01",
+     "R02",
+     "R06",
+     "R15"
+    ],
+    "fixed": [],
+    "answered": [
+     "P13"
+    ]
+   },
+   "next": [
+    {
+     "id": "R09",
+     "due": "2025-09-10"
+    },
+    {
+     "id": "R07",
+     "due": "2025-09-24"
+    },
+    {
+     "id": "R10",
+     "due": "2025-09-25"
+    },
+    {
+     "id": "R11",
+     "due": "2025-09-25"
+    },
+    {
+     "id": "R16",
+     "due": "2025-09-26"
+    },
+    {
+     "id": "R19",
+     "due": "2025-09-26"
+    },
+    {
+     "id": "R08",
+     "due": "2025-09-30"
+    }
+   ],
+   "questions": [
+    {
+     "id": "P05",
+     "title": "Required insurance list differs between the contract and the request",
+     "who": "Risk Manager",
+     "due": "2025-09-08"
+    },
+    {
+     "id": "P11",
+     "title": "Sixteen licenses, but no list of departments or users",
+     "who": "City project manager",
+     "due": "2025-10-03"
+    },
+    {
+     "id": "P07",
+     "title": "No sign-off person, review time or acceptance criteria for the system",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P10",
+     "title": "Data migration has no source list, record count or acceptance criteria",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P14",
+     "title": "Cloud system, but some answers describe customer-run software",
+     "who": "Vendor project manager",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P12",
+     "title": "Four paid training sessions have no length or split",
+     "who": "Vendor project manager",
+     "due": "2025-12-18"
+    }
+   ],
+   "defects": [],
+   "invoiced": "$0.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-09-26",
+   "state": "at_risk",
+   "headline": "Work starts on October 14, five business days late. The go-live date holds.",
+   "detail": "The insurance list was settled on Monday, and the certificates follow by October 3. The vendor will begin the design while the findings are still being written. That makes up the week.",
+   "calls": null,
+   "needs": [
+    {
+     "who": "City Manager",
+     "by": "2025-09-30",
+     "text": "Sign the agreement. The vendor has signed it, and all corrections are in (R08)."
+    }
+   ],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "working",
+    "R09": "passed",
+    "R10": "working",
+    "R11": "passed",
+    "R12": "waiting",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "waiting",
+    "R18": "waiting",
+    "R19": "passed",
+    "R20": "waiting",
+    "R21": "waiting",
+    "R22": "waiting",
+    "R23": "waiting",
+    "R24": "waiting",
+    "R25": "waiting",
+    "R26": "waiting",
+    "R27": "waiting",
+    "R28": "waiting",
+    "R29": "waiting",
+    "R30": "waiting",
+    "R31": "waiting",
+    "R32": "waiting",
+    "R33": "waiting",
+    "R34": "waiting",
+    "R35": "waiting",
+    "R36": "waiting",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "waiting",
+    "R41": "waiting",
+    "R42": "waiting",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "waiting"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 16,
+   "planned": 17,
+   "new": {
+    "passed": [
+     "R07",
+     "R09",
+     "R11",
+     "R16",
+     "R19"
+    ],
+    "fixed": [],
+    "answered": [
+     "P05",
+     "P25"
+    ]
+   },
+   "next": [
+    {
+     "id": "R08",
+     "due": "2025-09-30"
+    },
+    {
+     "id": "R10",
+     "due": "2025-10-03"
+    }
+   ],
+   "questions": [
+    {
+     "id": "P11",
+     "title": "Sixteen licenses, but no list of departments or users",
+     "who": "City project manager",
+     "due": "2025-10-03"
+    },
+    {
+     "id": "P07",
+     "title": "No sign-off person, review time or acceptance criteria for the system",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P10",
+     "title": "Data migration has no source list, record count or acceptance criteria",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P14",
+     "title": "Cloud system, but some answers describe customer-run software",
+     "who": "Vendor project manager",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P12",
+     "title": "Four paid training sessions have no length or split",
+     "who": "Vendor project manager",
+     "due": "2025-12-18"
+    }
+   ],
+   "defects": [],
+   "invoiced": "$0.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-10-03",
+   "state": "at_risk",
+   "headline": "The contract is signed and the insurance is approved.",
+   "detail": "The certificates are dated September 29, before the contract begins, and the Risk Manager approved them today. Those were the last papers the start of work was waiting for. All 16 licenses have an owner now. The notice to proceed goes out on Tuesday.",
+   "calls": null,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "waiting",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "waiting",
+    "R18": "waiting",
+    "R19": "passed",
+    "R20": "waiting",
+    "R21": "waiting",
+    "R22": "waiting",
+    "R23": "waiting",
+    "R24": "waiting",
+    "R25": "waiting",
+    "R26": "waiting",
+    "R27": "waiting",
+    "R28": "waiting",
+    "R29": "waiting",
+    "R30": "waiting",
+    "R31": "waiting",
+    "R32": "waiting",
+    "R33": "waiting",
+    "R34": "waiting",
+    "R35": "waiting",
+    "R36": "waiting",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "waiting",
+    "R41": "waiting",
+    "R42": "waiting",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "waiting"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 18,
+   "planned": 18,
+   "new": {
+    "passed": [
+     "R08",
+     "R10"
+    ],
+    "fixed": [],
+    "answered": [
+     "P11"
+    ]
+   },
+   "next": [
+    {
+     "id": "R12",
+     "due": "2025-10-14"
+    }
+   ],
+   "questions": [
+    {
+     "id": "P07",
+     "title": "No sign-off person, review time or acceptance criteria for the system",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P10",
+     "title": "Data migration has no source list, record count or acceptance criteria",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P14",
+     "title": "Cloud system, but some answers describe customer-run software",
+     "who": "Vendor project manager",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P12",
+     "title": "Four paid training sessions have no length or split",
+     "who": "Vendor project manager",
+     "due": "2025-12-18"
+    }
+   ],
+   "defects": [],
+   "invoiced": "$0.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-10-10",
+   "state": "at_risk",
+   "headline": "The notice to proceed is out. Work starts on October 14.",
+   "detail": "All seven departments have a date for their interview. The four training sessions are split between administrators, users and the city's own trainers.",
+   "calls": null,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "working",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "waiting",
+    "R18": "waiting",
+    "R19": "passed",
+    "R20": "waiting",
+    "R21": "waiting",
+    "R22": "waiting",
+    "R23": "waiting",
+    "R24": "waiting",
+    "R25": "waiting",
+    "R26": "waiting",
+    "R27": "waiting",
+    "R28": "waiting",
+    "R29": "waiting",
+    "R30": "waiting",
+    "R31": "waiting",
+    "R32": "waiting",
+    "R33": "waiting",
+    "R34": "waiting",
+    "R35": "waiting",
+    "R36": "waiting",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "waiting",
+    "R41": "waiting",
+    "R42": "waiting",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "waiting"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 18,
+   "planned": 19,
+   "new": {
+    "passed": [],
+    "fixed": [],
+    "answered": [
+     "P12",
+     "P28"
+    ]
+   },
+   "next": [
+    {
+     "id": "R12",
+     "due": "2025-10-14"
+    },
+    {
+     "id": "R20",
+     "due": "2025-10-24"
+    }
+   ],
+   "questions": [
+    {
+     "id": "P07",
+     "title": "No sign-off person, review time or acceptance criteria for the system",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P10",
+     "title": "Data migration has no source list, record count or acceptance criteria",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P14",
+     "title": "Cloud system, but some answers describe customer-run software",
+     "who": "Vendor project manager",
+     "due": "2025-11-07"
+    }
+   ],
+   "defects": [],
+   "invoiced": "$0.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-10-17",
+   "state": "at_risk",
+   "headline": "Work has started with the detailed plan, five business days late.",
+   "detail": "The interviews wait until the city has approved that plan. The City Clerk wrote down how the system will be accepted. A requirement passes when every check that can be run by then has passed, and nothing goes live with a serious defect open.",
+   "calls": null,
+   "needs": [
+    {
+     "who": "City project manager",
+     "by": "2025-10-24",
+     "text": "Approve the project plan (R20)."
+    }
+   ],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "waiting",
+    "R18": "waiting",
+    "R19": "passed",
+    "R20": "working",
+    "R21": "waiting",
+    "R22": "waiting",
+    "R23": "waiting",
+    "R24": "waiting",
+    "R25": "waiting",
+    "R26": "waiting",
+    "R27": "waiting",
+    "R28": "waiting",
+    "R29": "waiting",
+    "R30": "waiting",
+    "R31": "waiting",
+    "R32": "waiting",
+    "R33": "waiting",
+    "R34": "waiting",
+    "R35": "waiting",
+    "R36": "waiting",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "waiting",
+    "R41": "waiting",
+    "R42": "waiting",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "waiting"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 19,
+   "planned": 20,
+   "new": {
+    "passed": [
+     "R12"
+    ],
+    "fixed": [],
+    "answered": [
+     "P07"
+    ]
+   },
+   "next": [
+    {
+     "id": "R20",
+     "due": "2025-10-24"
+    }
+   ],
+   "questions": [
+    {
+     "id": "P10",
+     "title": "Data migration has no source list, record count or acceptance criteria",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P14",
+     "title": "Cloud system, but some answers describe customer-run software",
+     "who": "Vendor project manager",
+     "due": "2025-11-07"
+    }
+   ],
+   "defects": [],
+   "invoiced": "$0.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-10-24",
+   "state": "at_risk",
+   "headline": "The project plan is approved. The interviews start on Monday.",
+   "detail": "Each department shows the vendor how it files and finds its records today. The interviews are still five business days behind the first plan.",
+   "calls": null,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "waiting",
+    "R18": "waiting",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "waiting",
+    "R22": "waiting",
+    "R23": "waiting",
+    "R24": "waiting",
+    "R25": "waiting",
+    "R26": "waiting",
+    "R27": "waiting",
+    "R28": "waiting",
+    "R29": "waiting",
+    "R30": "waiting",
+    "R31": "waiting",
+    "R32": "waiting",
+    "R33": "waiting",
+    "R34": "waiting",
+    "R35": "waiting",
+    "R36": "waiting",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "waiting",
+    "R41": "waiting",
+    "R42": "waiting",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "waiting"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 20,
+   "planned": 20,
+   "new": {
+    "passed": [
+     "R20"
+    ],
+    "fixed": [],
+    "answered": []
+   },
+   "next": [],
+   "questions": [
+    {
+     "id": "P10",
+     "title": "Data migration has no source list, record count or acceptance criteria",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    },
+    {
+     "id": "P14",
+     "title": "Cloud system, but some answers describe customer-run software",
+     "who": "Vendor project manager",
+     "due": "2025-11-07"
+    }
+   ],
+   "defects": [],
+   "invoiced": "$0.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-10-31",
+   "state": "at_risk",
+   "headline": "Four of seven departments have been interviewed.",
+   "detail": "The department leads asked for scanned building plans in the data move. The City Clerk will take that up after the launch, because paper scanning isn't in this contract (C01).",
+   "calls": null,
+   "needs": [
+    {
+     "who": "City Clerk",
+     "by": "2025-11-07",
+     "text": "Say which records move and how many there are (P10)."
+    }
+   ],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "waiting",
+    "R18": "waiting",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "working",
+    "R22": "waiting",
+    "R23": "waiting",
+    "R24": "waiting",
+    "R25": "waiting",
+    "R26": "waiting",
+    "R27": "waiting",
+    "R28": "waiting",
+    "R29": "waiting",
+    "R30": "waiting",
+    "R31": "waiting",
+    "R32": "waiting",
+    "R33": "waiting",
+    "R34": "waiting",
+    "R35": "waiting",
+    "R36": "waiting",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "waiting",
+    "R41": "waiting",
+    "R42": "waiting",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "waiting"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 20,
+   "planned": 20,
+   "new": {
+    "passed": [],
+    "fixed": [],
+    "answered": [
+     "P14",
+     "P17",
+     "P30"
+    ]
+   },
+   "next": [
+    {
+     "id": "R21",
+     "due": "2025-11-14"
+    }
+   ],
+   "questions": [
+    {
+     "id": "P10",
+     "title": "Data migration has no source list, record count or acceptance criteria",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    }
+   ],
+   "defects": [],
+   "invoiced": "$1,575.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-11-07",
+   "state": "at_risk",
+   "headline": "All seven interviews are done. The count of the records is still missing.",
+   "detail": "The design began on Wednesday, ahead of the findings. The setup starts on November 24, and by then the vendor has to know how many records there are.",
+   "calls": null,
+   "needs": [
+    {
+     "who": "City Clerk",
+     "by": "2025-11-12",
+     "text": "Say which records move and how many there are (P10)."
+    },
+    {
+     "who": "City project manager",
+     "by": "2025-11-13",
+     "text": "Settle how long an approval may wait. Finance asks for one business day, and the departments ask for five."
+    }
+   ],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "working",
+    "R18": "waiting",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "working",
+    "R22": "waiting",
+    "R23": "working",
+    "R24": "waiting",
+    "R25": "waiting",
+    "R26": "waiting",
+    "R27": "waiting",
+    "R28": "waiting",
+    "R29": "waiting",
+    "R30": "waiting",
+    "R31": "waiting",
+    "R32": "waiting",
+    "R33": "waiting",
+    "R34": "waiting",
+    "R35": "waiting",
+    "R36": "waiting",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "waiting",
+    "R41": "waiting",
+    "R42": "waiting",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "waiting"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 20,
+   "planned": 21,
+   "new": {
+    "passed": [],
+    "fixed": [],
+    "answered": []
+   },
+   "next": [
+    {
+     "id": "R21",
+     "due": "2025-11-14"
+    },
+    {
+     "id": "R22",
+     "due": "2025-11-20"
+    },
+    {
+     "id": "R23",
+     "due": "2025-11-21"
+    }
+   ],
+   "questions": [
+    {
+     "id": "P10",
+     "title": "Data migration has no source list, record count or acceptance criteria",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    }
+   ],
+   "defects": [],
+   "invoiced": "$1,575.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-11-14",
+   "state": "at_risk",
+   "headline": "The findings are approved. The count of the records is four business days late.",
+   "detail": "The files in DocuWare are being counted department by department. Without that number nobody can tell later whether every record arrived. An approval may wait two business days, the city project manager decided. The design is on time for November 21.",
+   "calls": null,
+   "needs": [
+    {
+     "who": "City Clerk",
+     "by": "2025-11-19",
+     "text": "Give the number of files for each department and the limit for errors (P10)."
+    }
+   ],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "working",
+    "R18": "waiting",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "working",
+    "R23": "working",
+    "R24": "waiting",
+    "R25": "waiting",
+    "R26": "waiting",
+    "R27": "waiting",
+    "R28": "waiting",
+    "R29": "waiting",
+    "R30": "waiting",
+    "R31": "waiting",
+    "R32": "waiting",
+    "R33": "waiting",
+    "R34": "waiting",
+    "R35": "waiting",
+    "R36": "waiting",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "waiting",
+    "R41": "waiting",
+    "R42": "waiting",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "waiting"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 21,
+   "planned": 22,
+   "new": {
+    "passed": [
+     "R21"
+    ],
+    "fixed": [],
+    "answered": []
+   },
+   "next": [
+    {
+     "id": "R22",
+     "due": "2025-11-20"
+    },
+    {
+     "id": "R23",
+     "due": "2025-11-21"
+    },
+    {
+     "id": "R24",
+     "due": "2025-11-26"
+    }
+   ],
+   "questions": [
+    {
+     "id": "P10",
+     "title": "Data migration has no source list, record count or acceptance criteria",
+     "who": "City Clerk",
+     "due": "2025-11-07"
+    }
+   ],
+   "defects": [],
+   "invoiced": "$1,575.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-11-21",
+   "state": "on_plan",
+   "headline": "The project has caught up. The setup starts on Monday, as first planned.",
+   "detail": "The recommendations and the design are approved. 403,030 files will move, and at most 4 of 400 sampled records may be wrong.",
+   "calls": null,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "working",
+    "R18": "waiting",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "waiting",
+    "R25": "waiting",
+    "R26": "waiting",
+    "R27": "waiting",
+    "R28": "waiting",
+    "R29": "waiting",
+    "R30": "waiting",
+    "R31": "waiting",
+    "R32": "waiting",
+    "R33": "waiting",
+    "R34": "waiting",
+    "R35": "waiting",
+    "R36": "waiting",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "waiting",
+    "R41": "waiting",
+    "R42": "waiting",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "waiting"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 23,
+   "planned": 23,
+   "new": {
+    "passed": [
+     "R22",
+     "R23"
+    ],
+    "fixed": [],
+    "answered": [
+     "P10",
+     "P29"
+    ]
+   },
+   "next": [
+    {
+     "id": "R24",
+     "due": "2025-11-26"
+    },
+    {
+     "id": "R25",
+     "due": "2025-12-03"
+    },
+    {
+     "id": "R27",
+     "due": "2025-12-05"
+    }
+   ],
+   "questions": [],
+   "defects": [],
+   "invoiced": "$1,575.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-11-28",
+   "state": "on_plan",
+   "headline": "The licenses are switched on. The system runs on computers, tablets and phones.",
+   "detail": "Year 1 began on Monday. One install stopped because a server address was missing, and it went through the next day (D01).",
+   "calls": null,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "working",
+    "R18": "waiting",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "waiting",
+    "R26": "waiting",
+    "R27": "waiting",
+    "R28": "waiting",
+    "R29": "waiting",
+    "R30": "waiting",
+    "R31": "waiting",
+    "R32": "waiting",
+    "R33": "waiting",
+    "R34": "waiting",
+    "R35": "waiting",
+    "R36": "waiting",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "waiting",
+    "R41": "waiting",
+    "R42": "waiting",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "waiting"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 24,
+   "planned": 24,
+   "new": {
+    "passed": [
+     "R24"
+    ],
+    "fixed": [
+     "D01"
+    ],
+    "answered": []
+   },
+   "next": [
+    {
+     "id": "R25",
+     "due": "2025-12-03"
+    },
+    {
+     "id": "R27",
+     "due": "2025-12-05"
+    },
+    {
+     "id": "R26",
+     "due": "2025-12-09"
+    },
+    {
+     "id": "R40",
+     "due": "2025-12-09"
+    },
+    {
+     "id": "R36",
+     "due": "2025-12-10"
+    },
+    {
+     "id": "R28",
+     "due": "2025-12-11"
+    },
+    {
+     "id": "R17",
+     "due": "2025-12-12"
+    },
+    {
+     "id": "R31",
+     "due": "2025-12-12"
+    }
+   ],
+   "questions": [],
+   "defects": [],
+   "invoiced": "$23,150.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-12-05",
+   "state": "on_plan",
+   "headline": "Folders, templates and search are working. The last open point is answered.",
+   "detail": "DocuWare stays readable for 60 days after the go-live (P23). Today's test of the rights found two problems. A user stayed signed in after 15 idle minutes, and a read-only user could see a pay field (D04, D05). Both are tested again on Tuesday.",
+   "calls": null,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "working",
+    "R18": "waiting",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "passed",
+    "R26": "waiting",
+    "R27": "passed",
+    "R28": "waiting",
+    "R29": "waiting",
+    "R30": "waiting",
+    "R31": "waiting",
+    "R32": "waiting",
+    "R33": "waiting",
+    "R34": "waiting",
+    "R35": "waiting",
+    "R36": "waiting",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "failed",
+    "R41": "waiting",
+    "R42": "waiting",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "working"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 26,
+   "planned": 26,
+   "new": {
+    "passed": [
+     "R25",
+     "R27"
+    ],
+    "fixed": [
+     "D02",
+     "D03"
+    ],
+    "answered": [
+     "P23"
+    ]
+   },
+   "next": [
+    {
+     "id": "R26",
+     "due": "2025-12-09"
+    },
+    {
+     "id": "R40",
+     "due": "2025-12-09"
+    },
+    {
+     "id": "R36",
+     "due": "2025-12-10"
+    },
+    {
+     "id": "R28",
+     "due": "2025-12-11"
+    },
+    {
+     "id": "R17",
+     "due": "2025-12-12"
+    },
+    {
+     "id": "R31",
+     "due": "2025-12-12"
+    },
+    {
+     "id": "R32",
+     "due": "2025-12-16"
+    },
+    {
+     "id": "R41",
+     "due": "2025-12-16"
+    },
+    {
+     "id": "R30",
+     "due": "2025-12-17"
+    },
+    {
+     "id": "R42",
+     "due": "2025-12-18"
+    },
+    {
+     "id": "R45",
+     "due": "2025-12-19"
+    }
+   ],
+   "questions": [],
+   "defects": [
+    "D04",
+    "D05"
+   ],
+   "invoiced": "$23,150.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-12-12",
+   "state": "on_plan",
+   "headline": "The trial load worked. The other six departments follow on Monday.",
+   "detail": "17,596 of 17,605 files from Parks and Recreation arrived. The other 9 were damaged before the move. Two defects are open: a user could export a document without giving a reason (D09), and a policy that had been replaced kept its old closing date (D10).",
+   "calls": null,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "passed",
+    "R18": "waiting",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "passed",
+    "R26": "passed",
+    "R27": "passed",
+    "R28": "passed",
+    "R29": "working",
+    "R30": "working",
+    "R31": "passed",
+    "R32": "failed",
+    "R33": "waiting",
+    "R34": "waiting",
+    "R35": "working",
+    "R36": "passed",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "passed",
+    "R41": "failed",
+    "R42": "working",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "working"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 32,
+   "planned": 32,
+   "new": {
+    "passed": [
+     "R17",
+     "R26",
+     "R28",
+     "R31",
+     "R36",
+     "R40"
+    ],
+    "fixed": [
+     "D04",
+     "D05",
+     "D06",
+     "D07",
+     "D08"
+    ],
+    "answered": []
+   },
+   "next": [
+    {
+     "id": "R32",
+     "due": "2025-12-16"
+    },
+    {
+     "id": "R41",
+     "due": "2025-12-16"
+    },
+    {
+     "id": "R30",
+     "due": "2025-12-17"
+    },
+    {
+     "id": "R42",
+     "due": "2025-12-18"
+    },
+    {
+     "id": "R45",
+     "due": "2025-12-19"
+    },
+    {
+     "id": "R29",
+     "due": "2025-12-23"
+    },
+    {
+     "id": "R33",
+     "due": "2025-12-23"
+    }
+   ],
+   "questions": [],
+   "defects": [
+    "D09",
+    "D10"
+   ],
+   "invoiced": "$23,150.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-12-19",
+   "state": "on_plan",
+   "headline": "A social security number stayed readable at the edge of a page. It is fixed.",
+   "detail": "The team had set the search for such numbers to stop half an inch before the edge. It covers the whole page now, and the test passed three days later (D12). The rules for keeping records passed today, three business days late (D10). Two defects are open: late work stays with the same person (D13), and a hidden folder comes up in the public search (D14).",
+   "calls": null,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "passed",
+    "R18": "waiting",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "passed",
+    "R26": "passed",
+    "R27": "passed",
+    "R28": "passed",
+    "R29": "failed",
+    "R30": "passed",
+    "R31": "passed",
+    "R32": "passed",
+    "R33": "failed",
+    "R34": "waiting",
+    "R35": "working",
+    "R36": "passed",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "passed",
+    "R41": "passed",
+    "R42": "passed",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "passed"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 37,
+   "planned": 37,
+   "new": {
+    "passed": [
+     "R30",
+     "R32",
+     "R41",
+     "R42",
+     "R45"
+    ],
+    "fixed": [
+     "D09",
+     "D10",
+     "D11",
+     "D12"
+    ],
+    "answered": []
+   },
+   "next": [
+    {
+     "id": "R29",
+     "due": "2025-12-23"
+    },
+    {
+     "id": "R33",
+     "due": "2025-12-23"
+    }
+   ],
+   "questions": [],
+   "defects": [
+    "D13",
+    "D14"
+   ],
+   "invoiced": "$23,150.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2025-12-26",
+   "state": "on_plan",
+   "headline": "The system is built. The records, the training and the final test are left.",
+   "detail": "The workflows needed a third test, because the reminder for late work first went to the wrong person (D13). The hidden folder no longer comes up in the public search (D14).",
+   "calls": null,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "passed",
+    "R18": "waiting",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "passed",
+    "R26": "passed",
+    "R27": "passed",
+    "R28": "passed",
+    "R29": "passed",
+    "R30": "passed",
+    "R31": "passed",
+    "R32": "passed",
+    "R33": "passed",
+    "R34": "waiting",
+    "R35": "working",
+    "R36": "passed",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "passed",
+    "R41": "passed",
+    "R42": "passed",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "passed"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 39,
+   "planned": 39,
+   "new": {
+    "passed": [
+     "R29",
+     "R33"
+    ],
+    "fixed": [
+     "D13",
+     "D14"
+    ],
+    "answered": []
+   },
+   "next": [
+    {
+     "id": "R35",
+     "due": "2026-01-09"
+    }
+   ],
+   "questions": [],
+   "defects": [],
+   "invoiced": "$23,150.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2026-01-02",
+   "state": "at_risk",
+   "headline": "Four of seven departments are loaded. The system refused 571 files.",
+   "detail": "The files are from Human Resources, and nobody knows the reason yet. The other three departments are loaded by Tuesday. The full count and the check of 400 sampled records are on January 8.",
+   "calls": null,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "passed",
+    "R18": "waiting",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "passed",
+    "R26": "passed",
+    "R27": "passed",
+    "R28": "passed",
+    "R29": "passed",
+    "R30": "passed",
+    "R31": "passed",
+    "R32": "passed",
+    "R33": "passed",
+    "R34": "waiting",
+    "R35": "working",
+    "R36": "passed",
+    "R37": "waiting",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "passed",
+    "R41": "passed",
+    "R42": "passed",
+    "R43": "waiting",
+    "R44": "waiting",
+    "R45": "passed"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 39,
+   "planned": 39,
+   "new": {
+    "passed": [],
+    "fixed": [],
+    "answered": []
+   },
+   "next": [
+    {
+     "id": "R35",
+     "due": "2026-01-09"
+    },
+    {
+     "id": "R37",
+     "due": "2026-01-14"
+    },
+    {
+     "id": "R43",
+     "due": "2026-01-14"
+    },
+    {
+     "id": "R18",
+     "due": "2026-01-16"
+    }
+   ],
+   "questions": [],
+   "defects": [],
+   "invoiced": "$36,340.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2026-01-09",
+   "state": "at_risk",
+   "headline": "5,941 of 403,030 files are missing after the data move.",
+   "detail": "5,622 of them once came from Fortis, the system before DocuWare. They only carry a code for their type, and the table that explains the codes wasn't on the export list. The other 319 were damaged before the move. The technical engineer recommends loading all files from Fortis again (D15). 36 of the 40 hours in the price are used, and the last 4 are needed right before the go-live.",
+   "calls": null,
+   "needs": [
+    {
+     "who": "City Manager",
+     "by": "2026-01-13",
+     "text": "Approve 14 more hours to get that table and match its codes, $2,100.00 (C02)."
+    },
+    {
+     "who": "City project manager",
+     "by": "2026-01-13",
+     "text": "Choose one of three ways: go live on February 2 and repair the records afterward, load only the missing files, or load all files from Fortis again and go live on February 10."
+    }
+   ],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-12",
+    "go_live": "2026-02-02",
+    "closed": "2026-03-06"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "passed",
+    "R18": "working",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "passed",
+    "R26": "passed",
+    "R27": "passed",
+    "R28": "passed",
+    "R29": "passed",
+    "R30": "passed",
+    "R31": "passed",
+    "R32": "passed",
+    "R33": "passed",
+    "R34": "waiting",
+    "R35": "failed",
+    "R36": "passed",
+    "R37": "working",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "passed",
+    "R41": "passed",
+    "R42": "passed",
+    "R43": "working",
+    "R44": "waiting",
+    "R45": "passed"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20"
+   },
+   "passed": 39,
+   "planned": 40,
+   "new": {
+    "passed": [],
+    "fixed": [],
+    "answered": []
+   },
+   "next": [
+    {
+     "id": "R35",
+     "due": "2026-01-09"
+    },
+    {
+     "id": "R37",
+     "due": "2026-01-14"
+    },
+    {
+     "id": "R43",
+     "due": "2026-01-14"
+    },
+    {
+     "id": "R18",
+     "due": "2026-01-16"
+    },
+    {
+     "id": "R44",
+     "due": "2026-01-23"
+    }
+   ],
+   "questions": [],
+   "defects": [
+    "D15"
+   ],
+   "invoiced": "$36,340.00",
+   "agreed": "$42,365.00"
+  },
+  {
+   "ends": "2026-01-16",
+   "state": "late",
+   "headline": "The go-live moves to February 10, six business days later.",
+   "detail": "The City Manager signed the amendment for 14 more hours on Tuesday. The older files were loaded again by Friday, this time with their document types. The final test starts on January 21, after the second check.",
+   "calls": null,
+   "needs": [
+    {
+     "who": "City Clerk",
+     "by": "2026-01-20",
+     "text": "Decide where the 319 files stay that were damaged before the move (D15)."
+    }
+   ],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-21",
+    "go_live": "2026-02-10",
+    "closed": "2026-03-13"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "passed",
+    "R18": "passed",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "passed",
+    "R26": "passed",
+    "R27": "passed",
+    "R28": "passed",
+    "R29": "passed",
+    "R30": "passed",
+    "R31": "passed",
+    "R32": "passed",
+    "R33": "passed",
+    "R34": "waiting",
+    "R35": "failed",
+    "R36": "passed",
+    "R37": "passed",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "passed",
+    "R41": "passed",
+    "R42": "passed",
+    "R43": "passed",
+    "R44": "waiting",
+    "R45": "passed"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20",
+    "R34": "2026-02-12",
+    "R35": "2026-01-20",
+    "R44": "2026-02-04"
+   },
+   "passed": 42,
+   "planned": 43,
+   "new": {
+    "passed": [
+     "R18",
+     "R37",
+     "R43"
+    ],
+    "fixed": [],
+    "answered": []
+   },
+   "next": [
+    {
+     "id": "R35",
+     "due": "2026-01-20"
+    }
+   ],
+   "questions": [],
+   "defects": [
+    "D15"
+   ],
+   "invoiced": "$36,340.00",
+   "agreed": "$44,465.00"
+  },
+  {
+   "ends": "2026-01-23",
+   "state": "late",
+   "headline": "The records are complete, and the final test has started.",
+   "detail": "402,711 files are in, and 2 of 400 sampled records were wrong. The limit is 4. The 319 damaged files are public records too, so the City Clerk keeps them in a closed folder. The users are trained on Monday and Tuesday, and the departments test on Wednesday. A third workflow has to wait until after the launch (C03).",
+   "calls": null,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-21",
+    "go_live": "2026-02-10",
+    "closed": "2026-03-13"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "passed",
+    "R18": "passed",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "passed",
+    "R26": "passed",
+    "R27": "passed",
+    "R28": "passed",
+    "R29": "passed",
+    "R30": "passed",
+    "R31": "passed",
+    "R32": "passed",
+    "R33": "passed",
+    "R34": "working",
+    "R35": "passed",
+    "R36": "passed",
+    "R37": "passed",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "passed",
+    "R41": "passed",
+    "R42": "passed",
+    "R43": "passed",
+    "R44": "working",
+    "R45": "passed"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20",
+    "R34": "2026-02-12",
+    "R35": "2026-01-20",
+    "R44": "2026-02-04"
+   },
+   "passed": 43,
+   "planned": 44,
+   "new": {
+    "passed": [
+     "R35"
+    ],
+    "fixed": [
+     "D15"
+    ],
+    "answered": []
+   },
+   "next": [
+    {
+     "id": "R44",
+     "due": "2026-02-04"
+    }
+   ],
+   "questions": [],
+   "defects": [],
+   "invoiced": "$36,340.00",
+   "agreed": "$44,465.00"
+  },
+  {
+   "ends": "2026-01-30",
+   "state": "late",
+   "headline": "The final test found two defects. Both are tested again on February 4.",
+   "detail": "Human Resources can't find its forms by employee number (D16). The test users gave the screens 68 of 100 points, and 75 is the agreed score (D17). Three of the four training sessions are done.",
+   "calls": null,
+   "needs": [
+    {
+     "who": "Department leads",
+     "by": "2026-02-04",
+     "text": "Test the new start pages with your own records (D17)."
+    }
+   ],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-21",
+    "go_live": "2026-02-10",
+    "closed": "2026-03-13"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "passed",
+    "R18": "passed",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "passed",
+    "R26": "passed",
+    "R27": "passed",
+    "R28": "passed",
+    "R29": "passed",
+    "R30": "passed",
+    "R31": "passed",
+    "R32": "passed",
+    "R33": "passed",
+    "R34": "failed",
+    "R35": "passed",
+    "R36": "passed",
+    "R37": "passed",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "passed",
+    "R41": "passed",
+    "R42": "passed",
+    "R43": "passed",
+    "R44": "working",
+    "R45": "passed"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20",
+    "R34": "2026-02-12",
+    "R35": "2026-01-20",
+    "R44": "2026-02-04"
+   },
+   "passed": 43,
+   "planned": 44,
+   "new": {
+    "passed": [],
+    "fixed": [],
+    "answered": []
+   },
+   "next": [
+    {
+     "id": "R44",
+     "due": "2026-02-04"
+    },
+    {
+     "id": "R34",
+     "due": "2026-02-12"
+    }
+   ],
+   "questions": [],
+   "defects": [
+    "D16",
+    "D17"
+   ],
+   "invoiced": "$42,415.00",
+   "agreed": "$44,465.00"
+  },
+  {
+   "ends": "2026-02-06",
+   "state": "late",
+   "headline": "The decision is go. The system goes live on Tuesday, February 10.",
+   "detail": "Both fixes passed the second test, and the screens got 81 points. The City Manager decided this morning with all six conditions met. DocuWare closes for new files at 5 PM, and what was added since November is loaded over the weekend.",
+   "calls": null,
+   "needs": [
+    {
+     "who": "City Manager",
+     "by": "2026-02-09",
+     "text": "Decide a second time, once the final count is in."
+    }
+   ],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-21",
+    "go_live": "2026-02-10",
+    "closed": "2026-03-13"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "passed",
+    "R18": "passed",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "passed",
+    "R26": "passed",
+    "R27": "passed",
+    "R28": "passed",
+    "R29": "passed",
+    "R30": "passed",
+    "R31": "passed",
+    "R32": "passed",
+    "R33": "passed",
+    "R34": "working",
+    "R35": "passed",
+    "R36": "passed",
+    "R37": "passed",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "passed",
+    "R41": "passed",
+    "R42": "passed",
+    "R43": "passed",
+    "R44": "passed",
+    "R45": "passed"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20",
+    "R34": "2026-02-12",
+    "R35": "2026-01-20",
+    "R44": "2026-02-04"
+   },
+   "passed": 44,
+   "planned": 45,
+   "new": {
+    "passed": [
+     "R44"
+    ],
+    "fixed": [
+     "D16",
+     "D17"
+    ],
+    "answered": []
+   },
+   "next": [
+    {
+     "id": "R34",
+     "due": "2026-02-12"
+    }
+   ],
+   "questions": [],
+   "defects": [],
+   "invoiced": "$42,415.00",
+   "agreed": "$44,465.00"
+  },
+  {
+   "ends": "2026-02-13",
+   "state": "live",
+   "headline": "The system is live in all seven departments.",
+   "detail": "The last 6,118 files arrived over the weekend, and every count matched. On Thursday each department took a document through all seven functions in the live system, and the City Clerk signed off the last of the 45 requirements.",
+   "calls": 19,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-21",
+    "go_live": "2026-02-10",
+    "closed": "2026-03-13"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "passed",
+    "R18": "passed",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "passed",
+    "R26": "passed",
+    "R27": "passed",
+    "R28": "passed",
+    "R29": "passed",
+    "R30": "passed",
+    "R31": "passed",
+    "R32": "passed",
+    "R33": "passed",
+    "R34": "passed",
+    "R35": "passed",
+    "R36": "passed",
+    "R37": "passed",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "passed",
+    "R41": "passed",
+    "R42": "passed",
+    "R43": "passed",
+    "R44": "passed",
+    "R45": "passed"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20",
+    "R34": "2026-02-12",
+    "R35": "2026-01-20",
+    "R44": "2026-02-04"
+   },
+   "passed": 45,
+   "planned": 45,
+   "new": {
+    "passed": [
+     "R34"
+    ],
+    "fixed": [],
+    "answered": []
+   },
+   "next": [],
+   "questions": [],
+   "defects": [],
+   "invoiced": "$42,415.00",
+   "agreed": "$44,465.00"
+  },
+  {
+   "ends": "2026-02-20",
+   "state": "live",
+   "headline": "The first full week is over, and nobody has reported a missing record.",
+   "detail": "Most questions were about finding older files. Each department got a one-page guide to its own searches.",
+   "calls": 14,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-21",
+    "go_live": "2026-02-10",
+    "closed": "2026-03-13"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "passed",
+    "R18": "passed",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "passed",
+    "R26": "passed",
+    "R27": "passed",
+    "R28": "passed",
+    "R29": "passed",
+    "R30": "passed",
+    "R31": "passed",
+    "R32": "passed",
+    "R33": "passed",
+    "R34": "passed",
+    "R35": "passed",
+    "R36": "passed",
+    "R37": "passed",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "passed",
+    "R41": "passed",
+    "R42": "passed",
+    "R43": "passed",
+    "R44": "passed",
+    "R45": "passed"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20",
+    "R34": "2026-02-12",
+    "R35": "2026-01-20",
+    "R44": "2026-02-04"
+   },
+   "passed": 45,
+   "planned": 45,
+   "new": {
+    "passed": [],
+    "fixed": [],
+    "answered": []
+   },
+   "next": [],
+   "questions": [],
+   "defects": [],
+   "invoiced": "$42,415.00",
+   "agreed": "$44,465.00"
+  },
+  {
+   "ends": "2026-02-27",
+   "state": "live",
+   "headline": "The last invoice is out. The first year costs $44,465.00.",
+   "detail": "That is $2,100.00 more than the $42,365.00 agreed for Year 1 with the Forms Portal. It paid for the table of old document types. The staff report had planned $52,185.00.",
+   "calls": 9,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-21",
+    "go_live": "2026-02-10",
+    "closed": "2026-03-13"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "passed",
+    "R18": "passed",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "passed",
+    "R26": "passed",
+    "R27": "passed",
+    "R28": "passed",
+    "R29": "passed",
+    "R30": "passed",
+    "R31": "passed",
+    "R32": "passed",
+    "R33": "passed",
+    "R34": "passed",
+    "R35": "passed",
+    "R36": "passed",
+    "R37": "passed",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "passed",
+    "R41": "passed",
+    "R42": "passed",
+    "R43": "passed",
+    "R44": "passed",
+    "R45": "passed"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20",
+    "R34": "2026-02-12",
+    "R35": "2026-01-20",
+    "R44": "2026-02-04"
+   },
+   "passed": 45,
+   "planned": 45,
+   "new": {
+    "passed": [],
+    "fixed": [],
+    "answered": []
+   },
+   "next": [],
+   "questions": [],
+   "defects": [],
+   "invoiced": "$44,465.00",
+   "agreed": "$44,465.00"
+  },
+  {
+   "ends": "2026-03-06",
+   "state": "live",
+   "headline": "The handover to the city is ready.",
+   "detail": "The City Clerk and the system administrator take over next week. All 16 people with a license use the system. Invoices take about 5 business days so far, and it was 14 before. Every open item has an owner and a date.",
+   "calls": 5,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-21",
+    "go_live": "2026-02-10",
+    "closed": "2026-03-13"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "passed",
+    "R18": "passed",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "passed",
+    "R26": "passed",
+    "R27": "passed",
+    "R28": "passed",
+    "R29": "passed",
+    "R30": "passed",
+    "R31": "passed",
+    "R32": "passed",
+    "R33": "passed",
+    "R34": "passed",
+    "R35": "passed",
+    "R36": "passed",
+    "R37": "passed",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "passed",
+    "R41": "passed",
+    "R42": "passed",
+    "R43": "passed",
+    "R44": "passed",
+    "R45": "passed"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20",
+    "R34": "2026-02-12",
+    "R35": "2026-01-20",
+    "R44": "2026-02-04"
+   },
+   "passed": 45,
+   "planned": 45,
+   "new": {
+    "passed": [],
+    "fixed": [],
+    "answered": []
+   },
+   "next": [],
+   "questions": [],
+   "defects": [],
+   "invoiced": "$44,465.00",
+   "agreed": "$44,465.00"
+  },
+  {
+   "ends": "2026-03-13",
+   "state": "closed",
+   "headline": "The project is closed. It went live six business days later than planned.",
+   "detail": "All 45 requirements passed and all 17 defects are closed. Twelve items stay open, and the first one is due on April 1.",
+   "calls": 4,
+   "needs": [],
+   "steps": {
+    "kickoff": "2025-09-08",
+    "work_start": "2025-10-14",
+    "testing": "2026-01-21",
+    "go_live": "2026-02-10",
+    "closed": "2026-03-13"
+   },
+   "stand": {
+    "R01": "passed",
+    "R02": "passed",
+    "R03": "passed",
+    "R04": "passed",
+    "R05": "passed",
+    "R06": "passed",
+    "R07": "passed",
+    "R08": "passed",
+    "R09": "passed",
+    "R10": "passed",
+    "R11": "passed",
+    "R12": "passed",
+    "R13": "passed",
+    "R14": "passed",
+    "R15": "passed",
+    "R16": "passed",
+    "R17": "passed",
+    "R18": "passed",
+    "R19": "passed",
+    "R20": "passed",
+    "R21": "passed",
+    "R22": "passed",
+    "R23": "passed",
+    "R24": "passed",
+    "R25": "passed",
+    "R26": "passed",
+    "R27": "passed",
+    "R28": "passed",
+    "R29": "passed",
+    "R30": "passed",
+    "R31": "passed",
+    "R32": "passed",
+    "R33": "passed",
+    "R34": "passed",
+    "R35": "passed",
+    "R36": "passed",
+    "R37": "passed",
+    "R38": "passed",
+    "R39": "passed",
+    "R40": "passed",
+    "R41": "passed",
+    "R42": "passed",
+    "R43": "passed",
+    "R44": "passed",
+    "R45": "passed"
+   },
+   "moved": {
+    "R10": "2025-10-03",
+    "R11": "2025-09-26",
+    "R12": "2025-10-14",
+    "R20": "2025-10-24",
+    "R21": "2025-11-14",
+    "R22": "2025-11-20",
+    "R34": "2026-02-12",
+    "R35": "2026-01-20",
+    "R44": "2026-02-04"
+   },
+   "passed": 45,
+   "planned": 45,
+   "new": {
+    "passed": [],
+    "fixed": [],
+    "answered": []
+   },
+   "next": [],
+   "questions": [],
+   "defects": [],
+   "invoiced": "$44,465.00",
+   "agreed": "$44,465.00"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request to Launch</title>
+<link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pages.css">
+<link rel="stylesheet" href="panels.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" id="skip" href="#dock">Skip to the decision</a>
+<header class="top" id="top">
+  <div class="bar" id="bar"></div>
+  <div class="run" id="run" aria-hidden="true"></div>
+  <div class="slot" id="slot"></div>
+</header>
+<main id="main"></main>
+<section class="dock" id="dock" aria-label="Your decision"></section>
+<dialog id="index" class="full" aria-labelledby="index-title"></dialog>
+<dialog id="whole" class="tall" aria-labelledby="whole-title"></dialog>
+<dialog id="small" class="card" aria-labelledby="small-title"></dialog>
+<p class="sr" id="said" role="status"></p>
+<noscript>This page needs JavaScript to show the requirements.</noscript>
+</body>
+</html>
