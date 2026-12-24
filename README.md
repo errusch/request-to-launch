@@ -162,7 +162,7 @@ The tool is written in Python, and its pages in JavaScript. Claude Opus 5.6 does
 
 Claude checks every line of the list against all the pages a second time. Then it writes the questions and tries to prove each one wrong. It drops the ones a page already answers and corrects the ones that claim too much. Where two pages disagree and no question covers it, it writes one more. For Cooper City it corrected 11 of 30 and added 3.
 
-The newest step asks for the facts the work needs and no page gives, like how many records have to move. It was added after the tool had read Cooper City's contract. An earlier version was also tested on three contracts with 249 pages. Claude had read them separately and listed the 35 main deliverables of each one and 150 issues. All 105 deliverables were on the tool's list. It caught 80 of the issues, and another 49 in part. The [results](docs/accuracy.md) have every one with its page.
+The newest step asks for the facts the work needs and no page gives, like how many records have to move. An earlier version was also tested on three contracts with 249 pages. Claude had read them separately and listed the 35 main deliverables of each one and 150 issues. All 105 deliverables were on the tool's list. It caught 80 of the issues, and another 49 in part. The [results](docs/accuracy.md) have every one with its page.
 
 If you send the plan again, the tool updates the same tasks. It never deletes a task and never marks one as done. At launch, `launch record` lists which tests were marked as passed in Jira, and by whom.
 

@@ -21,7 +21,7 @@ So it got one more step. After the list of requirements is done, it goes through
 
 > How large is your current licensing database, in gigabytes? Which version of Oracle does it run on? In which file formats can its data be exported?
 
-On the licensing request the older steps raised 8 questions in both readings, and the new step added 35. Those questions had shown what the step has to do, so the second column only says that it works there. The permitting portal is the test. The code was frozen before the 254 questions were sorted and before the tool read the request. There the older steps raised 112 questions, and the new step added 61.
+On the licensing request the older steps raised 8 questions in both readings, and the new step added 35. The step was built from what those vendors asked, so the permitting portal is the test. The code was frozen before the 254 questions were sorted and before the tool read the request. There the older steps raised 112 questions, and the new step added 61.
 
 In the tables an asterisk marks an entry from the new step. A question counts for that step only when neither reader names an older entry.
 

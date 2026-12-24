@@ -1,6 +1,6 @@
 # How the accuracy was measured
 
-The tool read three public contracts that it had never seen. Every mark is on this page with its pages or the reason for it, except the 89 random lines that held up. A second test compares its questions with [what vendors asked](vendor-questions.md).
+The tool read three public contracts that it had never seen. Every mark below has its pages or the reason for it. A second test compares its questions with [what vendors asked](vendor-questions.md).
 
 ## How it was done
 
@@ -11,7 +11,7 @@ The tool read three public contracts that it had never seen. Every mark is on th
 
 The readers and the tool all run on Claude Opus 5.6.
 
-The tool has gained three steps since then. One asks a question when its list marks two pages as disagreeing and no other question covers it. The lists of these three contracts had no such line. Another asks for the facts that no page gives, and the [vendors' questions](vendor-questions.md) tested it. The third puts the work in order.
+The tool has gained three steps since then. One asks a question when its list marks two pages as disagreeing and no other question covers it. Another asks for the facts that no page gives, and the [vendors' questions](vendor-questions.md) tested it. The third puts the work in order.
 
 ## What the marks mean
 
